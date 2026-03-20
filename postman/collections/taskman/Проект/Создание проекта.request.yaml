@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{url}}/api/taskman/project/"
+method: POST
+headers:
+  - key: X-CSRF-TOKEN
+    value: 1iXLucMlIZyJya2TTr5YJc20JiEyPqWEaxxTVd1K
+    disabled: true
+body:
+  type: json
+  content: |-
+    {
+        "name": "test"
+    }
+order: 1000

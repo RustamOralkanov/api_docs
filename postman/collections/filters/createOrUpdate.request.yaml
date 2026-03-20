@@ -1,0 +1,25 @@
+$kind: http-request
+name: createOrUpdate
+url: "{{url}}/saved_filters/create_or_update"
+method: POST
+body:
+  type: urlencoded
+  content:
+    - key: id
+      value: "1"
+      disabled: true
+      description: id фильтра. При обновлении
+    - key: name_filter
+      value: название фильтров1
+      disabled: false
+      description: название для фильтров
+    - key: route_filter
+      value: service.warehouse.products
+      disabled: false
+      description: внутреннее название ендпоинта
+    - key: warehouse_id
+      value: "2"
+      disabled: false
+      description: значения фильтров
+examples: .resources/createOrUpdate.resources/examples
+order: 4494614403094510

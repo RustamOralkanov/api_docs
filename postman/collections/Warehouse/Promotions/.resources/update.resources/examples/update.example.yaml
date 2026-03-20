@@ -1,0 +1,99 @@
+$kind: http-example
+request:
+  url: "{{url}}/promotions"
+  method: PUT
+  headers:
+    Accept: application/json
+  body:
+    type: urlencoded
+    content:
+      - key: id
+        value: "5"
+      - key: name
+        value: api based promotionqwe
+        disabled: true
+        description: required
+      - key: purpose
+        value: "1"
+        disabled: true
+        description: required. 1 or 2
+      - key: start_at
+        value: 01/01/2025 00:00:00
+        disabled: true
+        description: required. Type date
+      - key: end_at
+        value: 01/01/2027 00:00:00
+        disabled: true
+        description: required. Type date
+      - key: type
+        value: "1"
+        disabled: true
+        description: required. 1 = products, 2 = categories, 3 = all products
+      - key: discount[type]
+        value: price
+        disabled: true
+      - key: discount[price]
+        value: "500"
+        disabled: true
+      - key: products[]
+        value: "5"
+        disabled: true
+      - key: products[]
+        value: "6"
+        disabled: true
+      - key: status
+        value: "1"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: nginx/1.29.2
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Powered-By: PHP/7.4.33
+    Cache-Control: no-cache, private
+    Date: Mon, 08 Dec 2025 10:21:47 GMT
+    X-RateLimit-Limit: "60"
+    X-RateLimit-Remaining: "58"
+    phpdebugbar-id: X8341f5792e7edece3095dc22d7027f3e
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: text
+    content: >-
+      {
+          "success": true,
+          "message": "Данные успешно обновлены",
+          "promotion": {
+              "id": 5,
+              "name": "api based promo",
+              "start_at": "2024-12-31T19:00:00.000000Z",
+              "end_at": "2026-12-31T19:00:00.000000Z",
+              "purpose": "Для клиентов",
+              "type": "На товары",
+              "discount": {
+                  "type": "Ценовая",
+                  "value": 500
+              },
+              "promocode": null,
+              "products": [
+                  {
+                      "id": 5,
+                      "name": "product1",
+                      "sku": "test",
+                      "link": "http://localhost:8000/service/warehouse/products/view/5",
+                      "photo": "http://localhost:8000/assets/media/product/no-image-ru.jpg"
+                  },
+                  {
+                      "id": 6,
+                      "name": "product2",
+                      "sku": "testtest",
+                      "link": "http://localhost:8000/service/warehouse/products/view/6",
+                      "photo": "http://localhost:8000/assets/media/product/no-image-ru.jpg"
+                  }
+              ],
+              "exclude_products": [],
+              "categories": null
+          }
+      }
+order: 1000

@@ -1,0 +1,25 @@
+$kind: http-request
+description: Добавление менеджера по каналу
+url: "{{url}}/warehouse/channels-managers/1"
+method: GET
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: warehouse_id
+      value: "9"
+    - key: managers[0][id]
+      value: "555"
+      disabled: true
+      description: необязательный параметр
+    - key: managers[0][channel_id]
+      value: "1"
+    - key: managers[0][manager_id]
+      value: "566"
+    - key: managers[0][type]
+      value: "1"
+    - key: managers[0][shipment_type]
+      value: "1"
+      description: может быть нулл. 1 - 7
+order: 19000

@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{url}}/api/taskman/step/update"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: Название
+      description: "Обязательный параметр. "
+    - type: text
+      key: step_id
+      value: "154"
+      description: Обязательный параметр. Id шага который нужно отредактировать
+    - type: text
+      key: color
+      value: red
+      description: Необязательный параметр. Цвет доски
+      disabled: true
+    - type: text
+      key: index
+      value: "4"
+      description: Необязательный параметр. Позиция колонки
+order: 2000

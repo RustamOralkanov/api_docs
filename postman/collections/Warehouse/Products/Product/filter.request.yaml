@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/product/filter"
+method: GET
+headers:
+  Accept: application/json
+order: 5000

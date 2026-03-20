@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{url}}/product-groups?limit=10&page=1&sort_field=products_count&sort_dir\
+  ection=desc"
+method: GET
+queryParams:
+  - key: limit
+    value: "10"
+  - key: page
+    value: "1"
+  - key: sort_field
+    value: products_count
+    description: products_count|id|name
+  - key: sort_direction
+    value: desc
+    description: asc|desc
+  - key: search
+    value: холод
+    disabled: true
+order: 1000

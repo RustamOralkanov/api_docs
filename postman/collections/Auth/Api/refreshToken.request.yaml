@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/refresh-token"
+method: POST
+body:
+  type: urlencoded
+  content:
+    refresh_token: "{{refreshToken}}"
+auth:
+  type: noauth
+order: 2000

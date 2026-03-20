@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{url}}/user/report-files"
+method: GET
+queryParams:
+  - key: statuses[]
+    value: pending
+    disabled: true
+  - key: statuses[]
+    value: in_processing
+    disabled: true
+  - key: statuses[]
+    value: error
+    disabled: true
+  - key: statuses[]
+    value: done
+    disabled: true
+  - key: types[]
+    value: products_list_excel
+    disabled: true
+  - key: types[]
+    value: product_price_list
+    disabled: true
+order: 1000

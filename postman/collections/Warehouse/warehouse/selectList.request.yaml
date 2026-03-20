@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url}}/warehouse/select-list"
+method: GET
+order: 3000

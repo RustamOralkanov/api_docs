@@ -1,0 +1,34 @@
+$kind: http-request
+url: "{{url}}/products/category/attribute"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: parent_id
+      value: "0"
+      description: Родитель атрибута. Если нет - 0
+    - key: category_id
+      value: "4"
+      description: id категории
+    - key: name
+      value: api based attribute
+      description: название категории
+    - key: description
+      value: description
+      description: Описание категории. Необязательное поле
+    - key: position
+      value: "1"
+      description: Позиция атрибута
+    - key: is_show_filter
+      value: "1"
+      description: "Показывать ли в магазине. "
+    - key: kind
+      value: color
+      description: тип атрибута. Необязательный параметр
+    - key: measurement_unit
+      value: бар
+      description: единица измерения. Необязательный параметр
+examples: ./.resources/update.resources/examples
+order: 4000

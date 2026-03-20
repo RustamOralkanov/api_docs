@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url}}/warehouse/permission"
+method: GET
+order: 12000

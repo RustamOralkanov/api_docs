@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/api/taskman/comment/delete"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: comment_id
+      value: "21"
+order: 3000

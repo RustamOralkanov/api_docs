@@ -1,0 +1,44 @@
+$kind: http-request
+url: "{{url}}/accounting/debt/clients?sort_direction=desc&manager_ids[]=566&cha\
+  nnel_ids[]=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: date_completed
+    value: null
+    disabled: true
+    description: Дата отпуска накладной
+  - key: debt_date
+    value: null
+    disabled: true
+    description: Дата возрата долга
+  - key: postponed
+    value: null
+    disabled: true
+    description: 1 или 0. При 1 знак <, при 0 знак >= debt_date
+  - key: page
+    value: null
+    disabled: true
+    description: текущая страница. По умолчанию 1
+  - key: limit
+    value: "10"
+    disabled: true
+    description: |-
+      Количество клиентов на одной странице
+      По умолчанию 10
+      Максимум 50
+  - key: sort_field
+    value: total_sum
+    disabled: true
+    description: Поле сортировки
+  - key: sort_direction
+    value: desc
+  - key: manager_ids[]
+    value: "566"
+  - key: client_ids[]
+    value: "6"
+    disabled: true
+  - key: channel_ids[]
+    value: "1"
+order: 2000

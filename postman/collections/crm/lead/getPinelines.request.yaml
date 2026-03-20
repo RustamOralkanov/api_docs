@@ -1,0 +1,5 @@
+$kind: http-request
+name: getPinelines
+url: "{{url}}/crm/leads/pineline/get_pinelines"
+method: GET
+order: 1714700217172051

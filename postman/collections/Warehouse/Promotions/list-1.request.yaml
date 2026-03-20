@@ -1,0 +1,5 @@
+$kind: http-request
+name: list
+url: "{{url}}/promotions"
+method: GET
+order: 4421761094385808

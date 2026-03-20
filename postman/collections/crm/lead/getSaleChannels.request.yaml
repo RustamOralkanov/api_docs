@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/crm/leads/get-sale-channels?search=шт"
+method: GET
+queryParams:
+  - key: ids[]
+    value: "1"
+    disabled: true
+  - key: search
+    value: шт
+order: 8000

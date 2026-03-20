@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{url}}/accounting/bills/select-list"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: limit
+    value: "1"
+    disabled: true
+  - key: page
+    value: "1"
+    disabled: true
+  - key: search
+    value: ал Быто
+    disabled: true
+  - key: ids[]
+    value: "2"
+    disabled: true
+order: 2000

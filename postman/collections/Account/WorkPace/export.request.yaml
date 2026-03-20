@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{url}}/user/workpace/export?date=2026-02-02&user_ids[]=1&user_ids[]=2&us\
+  er_ids[]=566"
+method: POST
+headers:
+  Accept: application/json
+queryParams:
+  - key: date
+    value: 2026-02-02
+  - key: user_ids[]
+    value: "1"
+  - key: user_ids[]
+    value: "2"
+  - key: user_ids[]
+    value: "566"
+order: 4000

@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{url}}/taskman/channels?board_id=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: search
+    value: Rus
+    disabled: true
+    description: Поиск по имени пользователей и названием канала
+  - key: board_id
+    value: "1"
+    description: выбраная доска
+order: 1000

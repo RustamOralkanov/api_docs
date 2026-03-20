@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/list_by_deadlines?board_id=45&search=as"
+method: GET
+queryParams:
+  board_id: "45"
+  search: as
+order: 2000

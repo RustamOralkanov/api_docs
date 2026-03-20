@@ -1,0 +1,32 @@
+$kind: http-request
+url: "{{url}}/api/taskman/board"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: test namedf
+      description: Обязательный параметр
+    - type: text
+      key: project_id
+      value: "9"
+      description: Обязательный параметр. Id проекта
+    - type: text
+      key: manager_id
+      value: "160"
+      description: id ответственного менеджера за доску. По дефолту 160
+    - type: text
+      key: users[0]
+      value: "566"
+      description: Необязательный параметр. массив id участников доски
+    - type: text
+      key: users[1]
+      value: "159"
+      description: Необязательный параметр. массив id участников доски
+      disabled: true
+    - type: text
+      key: channels[0]
+      value: "1"
+      description: Необязательный параметр. id прикрепленных каналов
+order: 1000

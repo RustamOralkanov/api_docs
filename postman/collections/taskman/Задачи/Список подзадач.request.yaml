@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/sub_tasks_list?task_id=3"
+method: GET
+queryParams:
+  task_id: "3"
+order: 14000

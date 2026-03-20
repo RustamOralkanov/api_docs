@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url}}/api/taskman/board/get_by_boards?board_ids[0]=45&board_ids[1]=2"
+method: GET
+queryParams:
+  - key: project_id
+    value: "1"
+    disabled: true
+  - key: board_ids[0]
+    value: "45"
+  - key: board_ids[1]
+    value: "2"
+order: 6000

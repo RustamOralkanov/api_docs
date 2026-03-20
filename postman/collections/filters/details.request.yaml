@@ -1,0 +1,9 @@
+$kind: http-request
+name: details
+url: "{{url}}/saved_filters?id=2"
+method: GET
+headers:
+  accept: application/json
+queryParams:
+  id: "2"
+order: 4388653735523099

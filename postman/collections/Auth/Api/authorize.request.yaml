@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url}}/authorize"
+method: POST
+order: 1000

@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{url}}/crm/leads/create"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: title
+      value: test
+    - type: text
+      key: stage_id
+      value: "1"
+    - type: text
+      key: manager_id
+      value: "1"
+examples: .resources/Создание лида.resources/examples
+order: 5000

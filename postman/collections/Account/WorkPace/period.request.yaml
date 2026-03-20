@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{url}}/user/workpace/period?from=2026-02-20&to=2026-02-28"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  from: 2026-02-20
+  to: 2026-02-28
+order: 3000

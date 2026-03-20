@@ -1,0 +1,36 @@
+$kind: http-request
+url: "{{url}}/account/users/confirmation_request/addition_post"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: confirming_user_id
+      value: ""
+      disabled: true
+      description: nullable
+    - key: action
+      value: accounting.operation.edit
+      description: |-
+        accounting.operation.edit
+        accounting.operation.delete
+    - key: record_id
+      value: "3930"
+      description: id операции
+    - key: total
+      value: "1000"
+      description: Сумма
+    - key: article_id
+      value: "95"
+      description: статья расходов. nullable
+    - key: is_invoice
+      value: ""
+      description: id накладной
+    - key: created_at
+      value: 2026-01-08
+      description: Дата создания
+    - key: reason
+      value: api based reason
+      description: причина действия
+order: 1000

@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{url}}/crm/leads/pineline/stage/update_list"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "pineline_id": 20,
+        "stages": [
+            {
+                "id": 60,
+                "name": "hello world",
+                "color": "grey"
+            }
+        ]
+    }
+order: 5000

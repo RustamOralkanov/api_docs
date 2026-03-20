@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{url}}/user/workpace/daily-not-attended?date=2026-02-02&display_day_off=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  date: 2026-02-02
+  display_day_off: "1"
+order: 3000

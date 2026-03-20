@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/delete"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: task_id
+      value: "2"
+      description: Обязательный параметр. Id задачи
+order: 3000

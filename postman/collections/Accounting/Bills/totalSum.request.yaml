@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/accounting/bills/total-sum?id=4"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  id: "4"
+order: 5000

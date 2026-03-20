@@ -1,0 +1,30 @@
+$kind: http-request
+url: "{{url}}/accounting/debt/by-client?client_id=5&sort_field=total_sum&sort_d\
+  irection=asc&channel_ids[]=1&manager_ids[]=566"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: client_id
+    value: "5"
+    description: ID клиента. required
+  - key: date_completed
+    value: 2026-01-01
+    disabled: true
+    description: Дата возрата долга
+  - key: debt_date
+    value: 2026-01-02
+    disabled: true
+    description: 1 или 0. При 1 знак <, при 0 знак >= debt_date
+  - key: postponed
+    value: "1"
+    disabled: true
+  - key: sort_field
+    value: total_sum
+  - key: sort_direction
+    value: asc
+  - key: channel_ids[]
+    value: "1"
+  - key: manager_ids[]
+    value: "566"
+order: 1000

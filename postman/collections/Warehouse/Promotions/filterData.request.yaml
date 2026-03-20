@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{url}}/promotions/filter_data?discount_type=discount"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  discount_type: discount
+examples: ./.resources/filterData.resources/examples
+order: 7000

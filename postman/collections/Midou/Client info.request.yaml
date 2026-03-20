@@ -1,0 +1,7 @@
+$kind: http-request
+description: Полная информация о клиент
+url: https://dev.zymyran.com/api/midou/client-info?client_id=326136
+method: GET
+queryParams:
+  client_id: "326136"
+order: 9000

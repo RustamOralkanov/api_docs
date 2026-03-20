@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/taskman/task/gantt/list_by_board?board_id=49
+method: GET
+queryParams:
+  board_id: "49"
+body:
+  type: formdata
+  content:
+    - type: text
+      key: board_id
+      value: "10"
+order: 8000

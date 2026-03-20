@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{url}}/product/cart"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: product_ids[]
+      value: "5"
+      disabled: true
+    - key: product_ids[]
+      value: "6"
+    - key: product_ids[]
+      value: "7"
+      disabled: true
+order: 2000

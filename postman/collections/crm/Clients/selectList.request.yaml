@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{url}}/crm/clients/select-list?manager_id=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: search
+    value: "+7"
+    disabled: true
+    description: поиск по имени, фамилии клиента, названию компании, телефону, id
+      компании, директору компании и requisites
+  - key: ids[]
+    value: "1"
+    disabled: true
+  - key: manager_id
+    value: "1"
+  - key: limit
+    value: "1"
+    disabled: true
+  - key: page
+    value: "2"
+    disabled: true
+order: 1000

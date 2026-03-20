@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/user/documents"
+method: GET
+headers:
+  Accept: application/json
+order: 1000

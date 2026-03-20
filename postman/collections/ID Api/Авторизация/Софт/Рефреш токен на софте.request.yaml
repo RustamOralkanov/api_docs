@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/api/refresh-token?refresh_token"
+method: POST
+queryParams:
+  refresh_token: null
+order: 3000

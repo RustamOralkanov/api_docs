@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/chronology?task_id=2"
+method: GET
+queryParams:
+  task_id: "2"
+order: 20000

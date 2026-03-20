@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{url}}/taskman/task/list_by_board?board_id=48"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: board_id
+    value: "48"
+  - key: search
+    value: test
+    disabled: true
+body:
+  type: formdata
+  content:
+    - type: text
+      key: board_id
+      value: "1"
+      disabled: true
+    - type: text
+      key: search
+      value: test
+      disabled: true
+order: 6000

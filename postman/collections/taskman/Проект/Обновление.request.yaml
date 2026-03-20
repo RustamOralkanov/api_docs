@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{url}}/api/taskman/project/update"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: project_id
+      value: "1"
+    - type: text
+      key: name
+      value: test 1
+order: 4000

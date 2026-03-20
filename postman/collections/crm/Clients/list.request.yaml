@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{url}}/crm/clients"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: ids[]
+    value: "1"
+    disabled: true
+  - key: ids[]
+    value: "2"
+    disabled: true
+  - key: id
+    value: "1"
+    disabled: true
+  - key: search
+    value: "77056761525"
+    disabled: true
+  - key: manager_id
+    value: "1"
+    disabled: true
+order: 2000

@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{url}}/warehouse"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    name[name_ru]: asd
+    name[name_kz]: sd
+    name[name_en]: s
+    name[name_ch]: d
+    parent_id: "0"
+    city_id: "1"
+    address: asdasdsaads
+    status: "1"
+    permission: "1"
+    show_leftovers: "1"
+    worker_ids[]: "566"
+    cashier_ids[]: "566"
+order: 5000

@@ -1,0 +1,32 @@
+$kind: http-request
+url: "{{url}}/promotions?limit=10&page=1&activity_status=active&sort_field=id&s\
+  ort_direction=asc&period_from=2024-12-30&period_to=2024-12-31"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: limit
+    value: "10"
+    description: лимит на страницу
+  - key: page
+    value: "1"
+    description: текущая страница
+  - key: name
+    value: empl
+    disabled: true
+    description: Для поиска
+  - key: activity_status
+    value: active
+    description: "Тип доступности: all (default), active, inactive, finished"
+  - key: sort_field
+    value: id
+    description: "Поле сортировки. default: id"
+  - key: sort_direction
+    value: asc
+    description: desc (default) или asc
+  - key: period_from
+    value: 2024-12-30
+  - key: period_to
+    value: 2024-12-31
+examples: ./.resources/list.resources/examples
+order: 1000

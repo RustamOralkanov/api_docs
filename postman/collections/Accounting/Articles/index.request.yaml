@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/accounting/articles?parent_id=0"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  parent_id: "0"
+order: 1000

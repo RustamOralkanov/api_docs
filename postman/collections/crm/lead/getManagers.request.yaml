@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/crm/leads/get-managers?ids[]=2"
+method: GET
+queryParams:
+  - key: smart
+    value: Maqsud
+    disabled: true
+  - key: ids[]
+    value: "2"
+order: 6000

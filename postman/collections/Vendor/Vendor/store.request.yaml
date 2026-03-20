@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url}}/vendor"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: name
+      value: api based
+      description: должен быть уникальным
+order: 2000

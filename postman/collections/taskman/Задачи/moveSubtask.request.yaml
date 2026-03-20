@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/subtask/move"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: task_id
+      value: "8"
+      description: Обязательный параметр. Id задачи
+    - type: text
+      key: index
+      value: "1"
+      description: Обязательный параметр. Позиция задачи в колонке
+order: 10000

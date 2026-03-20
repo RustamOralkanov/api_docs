@@ -1,0 +1,17 @@
+name: Globals
+values:
+    - key: aouthUrl
+      value: "https://id.zymyran.com"
+      enabled: true
+      type: default
+      description: OAuth server base URL
+    - key: email
+      value: ""
+      enabled: true
+      type: secret
+      description: Login email for OAuth
+    - key: password
+      value: ""
+      enabled: true
+      type: secret
+      description: Login password for OAuth

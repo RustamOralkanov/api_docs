@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/vendor/tariff/settings/tariff"
+method: DELETE
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    setting_id: "1"
+    tariff_id: "1"
+order: 4000

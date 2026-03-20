@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/accounting/bills/by-invoice"
+method: GET
+headers:
+  Accept: application/json
+order: 4000

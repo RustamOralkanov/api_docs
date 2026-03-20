@@ -1,0 +1,7 @@
+$kind: http-request
+name: daily
+url: "{{url}}/user/workpace/daily?date=2026-09-10"
+method: GET
+queryParams:
+  date: 2026-09-10
+order: 3092349001403766

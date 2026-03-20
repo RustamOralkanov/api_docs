@@ -1,0 +1,62 @@
+$kind: http-request
+url: "{{url}}/product/saved-filters"
+method: GET
+headers:
+  Accept: application/json
+body:
+  type: formdata
+  content:
+    - type: text
+      key: " id"
+      value: "3"
+      description: опционально, чтобы обновить существующий
+      disabled: true
+    - type: text
+      key: name
+      value: " Склад A"
+    - type: text
+      key: filter[warehouse_id]
+      value: "1"
+      disabled: true
+    - type: text
+      key: filter[category_id]
+      value: "4"
+      disabled: true
+    - type: text
+      key: filter[status_id]
+      value: "1"
+      disabled: true
+    - type: text
+      key: filter[progress]
+      value: "1"
+      disabled: true
+    - type: text
+      key: filter[progress]
+      value: "40"
+      disabled: true
+    - type: text
+      key: filter[brand_id]
+      value: "11"
+      disabled: true
+    - type: text
+      key: filter[supplier_id]
+      value: "5"
+      disabled: true
+    - type: text
+      key: filter[missing_data]
+      value: photo
+      disabled: true
+    - type: text
+      key: filter[config_type]
+      value: with_photo
+    - type: text
+      key: filter[promotion]
+      value: "2"
+      disabled: true
+    - type: text
+      key: filter[with_docs]
+      value: all
+    - type: text
+      key: filter[products_sku][]
+      value: test
+order: 3895520677979680

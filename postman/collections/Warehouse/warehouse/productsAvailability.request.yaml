@@ -1,0 +1,9 @@
+$kind: http-request
+description: Добавление менеджера по каналу
+url: "{{url}}/warehouse/product/availability?id=5"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  id: "5"
+order: 17000

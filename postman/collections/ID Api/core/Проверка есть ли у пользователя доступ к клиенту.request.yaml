@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/auth/check-client?client_id=17&client_secret=62SvzzTfFT5dSB3hJav4CqLD7H6lwuqGkefMebYz
+method: GET
+queryParams:
+  client_id: "17"
+  client_secret: 62SvzzTfFT5dSB3hJav4CqLD7H6lwuqGkefMebYz
+order: 5000

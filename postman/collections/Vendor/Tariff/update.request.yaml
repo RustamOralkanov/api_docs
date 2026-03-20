@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{url}}/vendor/tariff/tariffs/2"
+method: PUT
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: name
+      value: api based tariff
+      disabled: true
+      description: должен быть уникальным
+    - key: price
+      value: "30"
+    - key: vendor_id
+      value: "1"
+      disabled: true
+    - key: parent_id
+      value: ""
+      disabled: true
+order: 4000

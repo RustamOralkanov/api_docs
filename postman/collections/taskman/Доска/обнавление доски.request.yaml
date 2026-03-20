@@ -1,0 +1,32 @@
+$kind: http-request
+url: "{{url}}/taskman/board/update"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: test name
+      description: Обязательный параметр
+    - type: text
+      key: project_id
+      value: "9"
+      description: Обязательный параметр. Id проекта
+    - type: text
+      key: users[0]
+      value: "160"
+      description: Необязательный параметр. массив id участников доски. Нужно
+        отправлять весь список пользователей. Отсутствующих пользователей удалит
+        система
+    - type: text
+      key: users[1]
+      value: "159"
+      description: Необязательный параметр. массив id участников доски.Нужно
+        отправлять весь список пользователей. Отсутствующих пользователей удалит
+        система
+    - type: text
+      key: channels[0]
+      value: "1"
+      description: Необязательный параметр. id прикрепленных каналов.Нужно отправлять
+        весь список пользователей. Отсутствующих пользователей удалит система
+order: 2000

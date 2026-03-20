@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/crm/channels/users?channel_id=0"
+method: GET
+queryParams:
+  channel_id: "0"
+order: 2000

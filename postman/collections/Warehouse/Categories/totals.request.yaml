@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{url}}/category/totals"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: parent_id
+    value: "0"
+    disabled: true
+    description: родитель категории
+  - key: name
+    value: in
+    disabled: true
+    description: поиск по имени
+order: 4000

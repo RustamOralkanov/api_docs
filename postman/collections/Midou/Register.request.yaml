@@ -1,0 +1,21 @@
+$kind: http-request
+description: Регистрация пользователя в SOFT с помощью номера. Отправляется
+  номер клиента, имя, фамилия и ID клиента в Midou, обратно возвращается ID
+  клиента.
+url: https://dev.zymyran.com/api/midou/register?phone=+77776663355&name=Maqsud
+method: POST
+queryParams:
+  - key: phone
+    value: "+77776663355"
+  - key: name
+    value: Maqsud
+  - key: surname
+    value: null
+    disabled: true
+  - key: midou_id
+    value: "1"
+    disabled: true
+body:
+  type: json
+  content: ""
+order: 1000

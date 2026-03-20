@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/product-groups"
+method: PUT
+body:
+  type: urlencoded
+  content:
+    id: "2"
+    type_id: "1"
+    name: Группа 1 redacted
+    products[]: "5"
+order: 6000

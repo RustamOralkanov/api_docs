@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url}}/product-groups/select-list?ids[]=2&search=2"
+method: GET
+queryParams:
+  ids[]: "2"
+  search: "2"
+order: 4000

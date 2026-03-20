@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{url}}/vendor/category"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: name
+      value: api based 1
+      description: должен быть уникальным
+    - key: value
+      value: "100"
+      description: от -100 до 1000
+order: 2000

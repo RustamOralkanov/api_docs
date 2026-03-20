@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/notifications/channel?id=1&page=1&limit=15"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  id: "1"
+  page: "1"
+  limit: "15"
+examples: ./.resources/channel.resources/examples
+order: 2000

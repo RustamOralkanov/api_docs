@@ -1,0 +1,4 @@
+$kind: http-request
+url: http://164.92.140.159/api/clients
+method: GET
+order: 2000

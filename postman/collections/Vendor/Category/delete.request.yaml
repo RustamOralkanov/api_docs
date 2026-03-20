@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{url}}/vendor/category/1"
+method: DELETE
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: name
+      value: api based new
+      description: должен быть уникальным
+    - key: value
+      value: "100"
+      description: от -100 до 1000
+order: 4000

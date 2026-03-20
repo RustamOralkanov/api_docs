@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/accounting/articles/tree?id=49"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  id: "49"
+order: 6000

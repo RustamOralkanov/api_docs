@@ -1,0 +1,48 @@
+$kind: http-request
+url: "{{url}}/promotions"
+method: PUT
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: id
+      value: "5"
+    - key: name
+      value: api based promotionqwe
+      disabled: true
+      description: required
+    - key: purpose
+      value: "1"
+      disabled: true
+      description: required. 1 or 2
+    - key: start_at
+      value: 01/01/2025 00:00:00
+      disabled: true
+      description: required. Type date
+    - key: end_at
+      value: 01/01/2027 00:00:00
+      disabled: true
+      description: required. Type date
+    - key: type
+      value: "1"
+      disabled: true
+      description: required. 1 = products, 2 = categories, 3 = all products
+    - key: discount[type]
+      value: price
+      disabled: true
+    - key: discount[price]
+      value: "500"
+      disabled: true
+    - key: products[]
+      value: "5"
+      disabled: true
+    - key: products[]
+      value: "6"
+      disabled: true
+    - key: status
+      value: "1"
+    - key: promocode
+      value: "456123"
+examples: ./.resources/update.resources/examples
+order: 3000

@@ -1,0 +1,38 @@
+$kind: http-request
+url: "{{url}}/accounting/debt/export-excel"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: date_completed
+      value: ""
+      disabled: true
+      description: ID клиента
+    - key: client_id
+      value: ""
+      disabled: true
+      description: Дата отпуска накладной
+    - key: debt_date
+      value: ""
+      disabled: true
+      description: Дата возрата долга
+    - key: postponed
+      value: ""
+      disabled: true
+      description: 1 или 0. При 1 знак <, при 0 знак >= debt_date
+    - key: page
+      value: "1"
+    - key: limit
+      value: "50"
+    - key: channel_ids[]
+      value: "1"
+      disabled: true
+    - key: client_ids[]
+      value: "1"
+      disabled: true
+    - key: manager_ids[]
+      value: "566"
+      disabled: true
+order: 4000

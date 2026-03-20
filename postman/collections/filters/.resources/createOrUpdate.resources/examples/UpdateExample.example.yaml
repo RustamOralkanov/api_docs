@@ -1,0 +1,53 @@
+$kind: http-example
+request:
+  url: "{{url}}/saved_filters/create_or_update"
+  method: POST
+  body:
+    type: urlencoded
+    content:
+      - key: id
+        value: "1"
+        disabled: true
+        description: id фильтра. При обновлении
+      - key: name_filter
+        value: название фильтров1
+        disabled: false
+        description: название для фильтров
+      - key: route_filter
+        value: service.warehouse.products
+        disabled: false
+        description: внутреннее название ендпоинта
+      - key: warehouse_id
+        value: "1"
+        disabled: false
+        description: значения фильтров
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: server
+      value: nginx/1.29.6
+    - key: content-type
+      value: application/json
+    - key: transfer-encoding
+      value: chunked
+    - key: connection
+      value: keep-alive
+    - key: x-powered-by
+      value: PHP/8.3.30
+    - key: cache-control
+      value: no-cache, private
+    - key: date
+      value: Tue, 17 Mar 2026 04:45:07 GMT
+    - key: x-ratelimit-limit
+      value: "60"
+    - key: x-ratelimit-remaining
+      value: "59"
+    - key: access-control-allow-origin
+      value: "*"
+  body:
+    type: json
+    content: '{"success":true,"message":"\u0423\u0441\u043f\u0435\u0448\u043d\u043e
+      \u0441\u043e\u0445\u0440\u0430\u043d\u0435\u043d\u043e!","data":1}'
+order: 1773722731837
+name: UpdateExample

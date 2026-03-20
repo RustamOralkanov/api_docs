@@ -1,0 +1,51 @@
+$kind: http-example
+request:
+  url: "{{url}}/promotions/tabs"
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: nginx/1.29.2
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Powered-By: PHP/7.4.33
+    Cache-Control: no-cache, private
+    Date: Mon, 08 Dec 2025 10:23:45 GMT
+    X-RateLimit-Limit: "60"
+    X-RateLimit-Remaining: "54"
+    phpdebugbar-id: X4a581cdc90b85e2f0b1cb4901d5901d5
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: text
+    content: |-
+      {
+          "success": true,
+          "data": [
+              {
+                  "id": 0,
+                  "name": "Все",
+                  "value": "all",
+                  "param_name": "status",
+                  "count": 6
+              },
+              {
+                  "id": 1,
+                  "name": "Активные",
+                  "value": "active",
+                  "param_name": "status",
+                  "count": 5
+              },
+              {
+                  "id": 2,
+                  "name": "Завершенные",
+                  "value": "finished",
+                  "param_name": "status",
+                  "count": 1
+              }
+          ]
+      }
+order: 1000

@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/is_hot"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: task_id
+      value: "4"
+    - type: text
+      key: is_hot
+      value: "1"
+order: 12000

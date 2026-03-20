@@ -1,0 +1,134 @@
+$kind: collection
+description: >-
+  API для мобильного приложения компании MIDOU.
+
+
+  Эти эндпойнты предназначены для интеграции с ERM системой компании (Далее
+  SOFT), предоставляющий инструментарий для менеджемента деятельности, в нашем
+  случае, клиентов-партнеров MIDOU.
+
+
+  Подлинность подтверждается с помощью Bearer токена, соответственно нужно
+  отправлять токен на каждый эндпойнт.
+scripts:
+  - type: http:beforeRequest
+    code: >
+      var url = pm.request.url.toString();
+
+      if (url.includes("/authorize") || url.includes("/refresh-token") ||
+      url.includes("/api/login")) {
+          return;
+      }
+
+
+      var apiUrl = pm.environment.get("url");
+
+      var now = new Date();
+
+
+      var accessExp = pm.environment.get("accessTokenExpiresAt");
+
+      var accessExpired = !accessExp || new Date(accessExp) <= now;
+
+
+      if (!accessExpired) {
+          return;
+      }
+
+
+      var refreshExp = pm.environment.get("refreshTokenExpiresAt");
+
+      var refreshExpired = !refreshExp || new Date(refreshExp) <= now;
+
+
+      if (!refreshExpired) {
+          var refreshToken = pm.environment.get("refreshToken");
+          pm.sendRequest({
+              url: apiUrl + "/refresh-token",
+              method: "POST",
+              header: {
+                  "Content-Type": "application/json",
+                  "Accept": "application/json"
+              },
+              body: {
+                  mode: "raw",
+                  raw: JSON.stringify({ refresh_token: refreshToken })
+              }
+          }, function (err, res) {
+              if (!err && res.code === 200) {
+                  var data = res.json().data;
+                  pm.environment.set("accessToken", data.access_token);
+                  pm.environment.set("accessTokenExpiresAt", data.expires_at);
+                  pm.environment.set("refreshToken", data.refresh_token);
+                  pm.environment.set("refreshTokenExpiresAt", data.refresh_expires_at);
+              } else {
+                  console.log("Refresh failed, trying authorize...");
+                  doAuthorize();
+              }
+          });
+      } else {
+          doAuthorize();
+      }
+
+
+      function doAuthorize() {
+          var idToken = pm.environment.get("idToken");
+          if (!idToken) {
+              var aouthUrl = pm.globals.get("aouthUrl");
+              var email = pm.globals.get("email");
+              var password = pm.globals.get("password");
+              pm.sendRequest({
+                  url: aouthUrl + "/api/login",
+                  method: "POST",
+                  header: {
+                      "Content-Type": "application/json",
+                      "Accept": "application/json"
+                  },
+                  body: {
+                      mode: "raw",
+                      raw: JSON.stringify({ email: email, password: password })
+                  }
+              }, function (err, res) {
+                  if (!err && res.code === 200) {
+                      var token = res.json().access_token;
+                      pm.environment.set("idToken", token);
+                      callAuthorize(token);
+                  } else {
+                      console.log("Login failed", err || res.code);
+                  }
+              });
+          } else {
+              callAuthorize(idToken);
+          }
+      }
+
+
+      function callAuthorize(idToken) {
+          var apiUrl = pm.environment.get("url");
+          pm.sendRequest({
+              url: apiUrl + "/authorize",
+              method: "POST",
+              header: {
+                  "Authorization": "Bearer " + idToken,
+                  "Accept": "application/json"
+              }
+          }, function (err, res) {
+              if (!err && res.code === 200) {
+                  var data = res.json().data;
+                  pm.environment.set("accessToken", data.token);
+                  pm.environment.set("accessTokenExpiresAt", data.expires_time);
+                  pm.environment.set("refreshToken", data.refresh_token);
+                  pm.environment.set("refreshTokenExpiresAt", data.refresh_expires_at);
+              } else {
+                  console.log("Authorize failed", err || res.code);
+                  console.log(res.json());
+              }
+          });
+      }
+    language: text/javascript
+auth:
+  - id: ""
+    type: bearer
+    name: bearer auth
+    credentials:
+      token: "{{accessToken}}"

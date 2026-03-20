@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/api/taskman/project/delete"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: project_id
+      value: "4"
+order: 5000

@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/accounting/operations/types"
+method: GET
+headers:
+  Accept: application/json
+order: 3000

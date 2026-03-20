@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/mass_update"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: tasks[0]
+      value: "11"
+    - type: text
+      key: tasks[1]
+      value: "12"
+    - type: text
+      key: is_hot
+      value: "1"
+    - type: text
+      key: delete
+      value: "1"
+order: 18000

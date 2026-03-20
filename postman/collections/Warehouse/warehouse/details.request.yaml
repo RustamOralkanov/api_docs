@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/warehouse/detail?warehouse_id=1"
+method: GET
+queryParams:
+  warehouse_id: "1"
+order: 2000

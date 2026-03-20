@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/product/reservations/1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: search
+    value: product1
+    disabled: true
+order: 4000

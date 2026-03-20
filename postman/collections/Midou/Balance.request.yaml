@@ -1,0 +1,8 @@
+$kind: http-request
+description: Получение информации о балансе клиента, нужно отправлять ID клиента
+  для получение баланса.
+url: https://dev.zymyran.com/api/midou/balance?client_id=1
+method: GET
+queryParams:
+  client_id: "1"
+order: 2000

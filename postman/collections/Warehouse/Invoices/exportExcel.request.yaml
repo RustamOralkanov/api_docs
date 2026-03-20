@@ -1,0 +1,275 @@
+$kind: http-request
+description: |-
+  # Создание накладной (Store)
+
+  ## Обязательные поля
+
+  ### manager_id
+
+  - **Тип:** integer
+      
+  - **Описание:** ID менеджера, ответственного за накладную
+      
+  - **Пример:** `42`
+      
+
+  ### client_id
+
+  - **Тип:** integer
+      
+  - **Описание:** ID клиента
+      
+  - **Пример:** `315`
+      
+
+  ### service_point
+
+  - **Тип:** integer
+      
+  - **Описание:** ID точки обслуживания (склад)
+      
+  - **Пример:** `1`
+      
+
+  ### shipment_type
+
+  - **Тип:** integer
+      
+  - **Описание:** Способ доставки
+      
+      - `1` — Доставка по городу
+          
+      - `2` — Самовывоз
+          
+      - `3` — Логистическая компания
+          
+      - `4` — Доставка до место (Базар, ЖД, Сайран)
+          
+      - `5` — Платная доставка
+          
+      - `6` — Zammler
+          
+      - `7` — Kaspi Express
+          
+  - **Пример:** `2`
+      
+
+  ### shipment_date
+
+  - **Тип:** date
+      
+  - **Описание:** Планируемая дата отгрузки
+      
+  - **Пример:** `"2026-02-10"`
+      
+
+  ### shipment_point
+
+  - **Тип:** integer
+      
+  - **Описание:** ID склада, откуда производится отгрузка
+      
+  - **Пример:** `3`
+      
+
+  ### shipment_urgency
+
+  - **Тип:** integer
+      
+  - **Описание:** Срочность (0 — не срочно, 1 — срочно)
+      
+  - **Пример:** `0`
+      
+
+  ### with_docs
+
+  - **Тип:** integer
+      
+  - **Описание:** С документами (0 — без, 1 — с документами)
+      
+  - **Пример:** `1`
+      
+
+  ### payments_method
+
+  - **Тип:** integer
+      
+  - **Описание:** Способ оплаты
+      
+      - `1` — Оплата картой
+          
+      - `2` — Наличная оплата
+          
+      - `3` — Счет на оплату
+          
+      - `4` — Перевод на карту
+          
+      - `5` — Водителем при получении
+          
+      - `6` — Предоплата
+          
+      - `7` — Смешанная
+          
+      - `8` — Kaspi QR
+          
+      - `9` — Кредит
+          
+  - **Пример:** `1`
+      
+
+  ### sale_channel
+
+  - **Тип:** integer
+      
+  - **Описание:** ID канала продаж
+      
+  - **Пример:** `4`
+      
+
+  ### type
+
+  - **Тип:** integer
+      
+  - **Описание:** Тип накладной
+      
+      - `1` — Обычная
+          
+      - `2` — Возвратная
+          
+      - `3` — Предзаказ
+          
+      - `5` — Обменная
+          
+  - **Пример:** `1`
+      
+
+  ### country_id
+
+  - **Тип:** integer
+      
+  - **Описание:** ID страны доставки
+      
+  - **Пример:** `1`
+      
+
+  ### city_id
+
+  - **Тип:** integer
+      
+  - **Описание:** ID города доставки
+      
+  - **Пример:** `12`
+      
+
+  ### products
+
+  - **Тип:** array (минимум 1 элемент)
+      
+  - **Описание:** Список товаров
+      
+
+  | Поле | Тип | Описание | Пример |
+  | --- | --- | --- | --- |
+  | `id` | integer | ID товара | `501` |
+  | `qty` | integer | Количество (от 1) | `3` |
+  | `price` | numeric | Цена за единицу | `15000` |
+  | `discount` | numeric / null | Сумма скидки | `500` |
+
+  ---
+
+  ## Необязательные поля
+
+  ### related_invoices
+
+  - **Тип:** integer\[\]
+      
+  - **Описание:** Массив ID связанных накладных
+      
+  - **Пример:** `[1044, 1045]`
+      
+
+  ### debt_return_date
+
+  - **Тип:** date / null
+      
+  - **Описание:** Дата возврата долга
+      
+  - **Пример:** `"2026-03-15"`
+      
+
+  ### lead_id
+
+  - **Тип:** integer
+      
+  - **Описание:** ID связанного лида
+      
+  - **Пример:** `201`
+      
+
+  ### marketplace_type
+
+  - **Тип:** string / null
+      
+  - **Описание:** Маркетплейс (`halyk`, `ozon`, `jmart`, `wildberries`, `kaspi`)
+      
+  - **Пример:** `"kaspi"`
+      
+
+  ### marketplace_number
+
+  - **Тип:** numeric / null
+      
+  - **Описание:** Номер заказа на маркетплейсе
+      
+  - **Пример:** `78456123`
+      
+
+  ---
+
+  ## Пример запроса
+
+  ``` json
+  {
+    "manager_id": 42,
+    "client_id": 315,
+    "service_point": 1,
+    "shipment_type": 2,
+    "shipment_date": "2026-02-10",
+    "shipment_point": 3,
+    "shipment_urgency": 0,
+    "with_docs": 1,
+    "payments_method": 1,
+    "sale_channel": 4,
+    "type": 1,
+    "country_id": 1,
+    "city_id": 12,
+    "debt_return_date": null,
+    "marketplace_type": "kaspi",
+    "marketplace_number": 78456123,
+    "lead_id": 201,
+    "related_invoices": [1044, 1045],
+    "products": [
+      { "id": 501, "qty": 3, "price": 15000, "discount": 500 },
+      { "id": 734, "qty": 1, "price": 42000, "discount": null }
+    ]
+  }
+
+   ```
+url: "{{url}}/invoice/export_excel"
+method: POST
+headers:
+  Accept: application/json
+queryParams:
+  - key: sort
+    value: asc_sum
+    disabled: true
+    description: любое поле возращаемое
+  - key: direction
+    value: null
+    disabled: true
+    description: desc|asc
+  - key: sortby
+    value: desc_sum
+    disabled: true
+    description: default|newest|oldest|completed_oldest|asc_sum|desc_sum
+order: 43000

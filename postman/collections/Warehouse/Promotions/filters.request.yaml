@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url}}/promotions/filters"
+method: GET
+headers:
+  Accept: application/json
+examples: ./.resources/filters.resources/examples
+order: 5000

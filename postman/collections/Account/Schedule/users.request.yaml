@@ -1,0 +1,7 @@
+$kind: http-request
+name: users
+url: "{{url}}/user/schedule/users"
+method: GET
+headers:
+  Accept: application/json
+order: 3974462897162497

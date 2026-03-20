@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/client/users?client_id=15&client_secret=Y4Fqeid3dDx9UTcHiZFCsipIh9XQo1YYmVOGYE0Q
+method: GET
+queryParams:
+  client_id: "15"
+  client_secret: Y4Fqeid3dDx9UTcHiZFCsipIh9XQo1YYmVOGYE0Q
+order: 1000

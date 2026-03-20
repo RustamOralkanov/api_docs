@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{url}}/accounting/operations/move"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: bill_id_from
+      value: "1"
+    - key: bill_id_to
+      value: "2"
+    - key: comments
+      value: ""
+      description: nullable
+    - key: total
+      value: "1000"
+order: 7000

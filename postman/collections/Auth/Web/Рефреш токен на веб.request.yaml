@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{test}}/api/jwt/refresh"
+method: POST
+headers:
+  Accept: application/json
+order: 1000

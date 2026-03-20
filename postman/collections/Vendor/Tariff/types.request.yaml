@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url}}/vendor/tariff/vendor/1/types"
+method: GET
+order: 5000

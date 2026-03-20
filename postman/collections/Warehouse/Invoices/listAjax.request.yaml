@@ -1,0 +1,67 @@
+$kind: http-request
+url: "{{url}}/invoice/list-ajax"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: page
+    value: "1"
+    disabled: true
+    description: текушая страница
+  - key: limit
+    value: "12"
+    disabled: true
+    description: количество предлметов на одной странице. Макс - 50
+  - key: search
+    value: "1766471182100"
+    disabled: true
+    description: поиск по invoice_id (неполное заполнение)
+  - key: smart
+    value: null
+    disabled: true
+    description: invoice_id, comments, Kaspi/Halyk/Ozon/JMart/WB numbers
+  - key: status_id[]
+    value: null
+    disabled: true
+    description: фильтрация по статусам (массив)
+  - key: status
+    value: null
+    disabled: true
+    description: фильтрация по статусам (одно значение)
+  - key: date
+    value: other
+    disabled: true
+    description: today|yesterday|other|any
+  - key: date_other_from
+    value: 2025-11-26
+    disabled: true
+    description: когда поле date выбран "other"
+  - key: date_other_to
+    value: 2025-11-27
+    disabled: true
+    description: когда поле date выбран "other"
+  - key: date_created_from
+    value: 2025-11-27
+    disabled: true
+    description: поиск по полю created_at
+  - key: date_created_to
+    value: 2025-11-27
+    disabled: true
+    description: поиск по полю created_at
+  - key: date_created_checked
+    value: "1"
+    disabled: true
+    description: Чтобы работали поля date_created_from & date_created_to
+  - key: date_assembled_from
+    value: 2025-11-26
+    disabled: true
+    description: Дата сборки
+  - key: date_assembled_to
+    value: 2025-11-27
+    disabled: true
+    description: Дата сборки
+  - key: date_assembled_checked
+    value: "1"
+    disabled: true
+    description: для работы поиска по "дате сборки"
+order: 13000

@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/accounting/bills"
+method: DELETE
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    id: "8"
+order: 7000

@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/crm/leads/delete-lead"
+method: POST
+body:
+  type: urlencoded
+  content:
+    ids[]: "7"
+order: 9000

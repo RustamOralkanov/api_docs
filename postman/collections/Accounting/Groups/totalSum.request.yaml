@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{url}}/accounting/bills/groups/total-sum?sort_field=balance&sort_directi\
+  on=desc"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: page
+    value: "1"
+    disabled: true
+  - key: limit
+    value: "1"
+    disabled: true
+  - key: sort_field
+    value: balance
+    description: "Сортировка по: id, name, bills_count, balance"
+  - key: sort_direction
+    value: desc
+    description: asc or desc
+order: 1000

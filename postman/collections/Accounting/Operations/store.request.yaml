@@ -1,0 +1,28 @@
+$kind: http-request
+url: "{{url}}/accounting/operations"
+method: POST
+body:
+  type: urlencoded
+  content:
+    - key: bill_id
+      value: "1"
+    - key: type
+      value: "1"
+    - key: total
+      value: "1000"
+    - key: invoice_id
+      value: ""
+      disabled: true
+      description: nullable
+    - key: bill_outlay_id
+      value: ""
+      disabled: true
+      description: nullable
+    - key: article_id
+      value: ""
+      disabled: true
+      description: nullable
+    - key: comments
+      value: ""
+      description: nullable
+order: 6000

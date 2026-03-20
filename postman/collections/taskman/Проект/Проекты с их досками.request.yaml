@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url}}/api/taskman/project/projects_with_boards"
+method: GET
+order: 3000

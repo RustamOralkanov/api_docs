@@ -1,0 +1,41 @@
+$kind: http-example
+request:
+  url: "{{url}}/promotions/filter_options?param=type"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    param: type
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: nginx/1.29.2
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Powered-By: PHP/7.4.33
+    Cache-Control: no-cache, private
+    Date: Mon, 08 Dec 2025 10:25:10 GMT
+    X-RateLimit-Limit: "60"
+    X-RateLimit-Remaining: "58"
+    phpdebugbar-id: Xd15dcf4e9b2730f5ae5b480e38bfff2b
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: text
+    content: |-
+      [
+          {
+              "id": 1,
+              "name": "На товары"
+          },
+          {
+              "id": 2,
+              "name": "На категории"
+          },
+          {
+              "id": 3,
+              "name": "На все товары"
+          }
+      ]
+order: 3000

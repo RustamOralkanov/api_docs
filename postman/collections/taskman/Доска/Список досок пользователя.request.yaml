@@ -1,0 +1,5 @@
+$kind: http-request
+name: Список досок пользователя
+url: "{{url}}/taskman/board/get_by_user"
+method: GET
+order: 3000

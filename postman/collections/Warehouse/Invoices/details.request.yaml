@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/invoice/detail?id=2"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  id: "2"
+order: 14000

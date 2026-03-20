@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{url}}/product/quick_search"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: search
+    value: product1
+    disabled: true
+  - key: exclude_category_ids[]
+    value: "3"
+    disabled: true
+  - key: warehouse_id
+    value: null
+    disabled: true
+order: 2000

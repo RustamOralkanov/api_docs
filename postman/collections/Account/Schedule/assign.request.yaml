@@ -1,0 +1,98 @@
+$kind: http-request
+url: "{{url}}/user/schedule/assign"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: user_ids[]
+      value: "2"
+      description: Массив пользователей у которых будет изменен график
+    - key: type
+      value: "3"
+      description: Рабочее|свободное|цикличное -> 1|2|3
+    - key: acceptable_time_shift
+      value: 02:00
+      description: Допустимый сдвиг по времени. Формат H:i
+    - key: schedule[0][day_of_week]
+      value: "1"
+      description: 1-7, всегда принимается массив из 7 дней. day_of_week проверяет на
+        дубликат, так что передать 2 понедельника нельзя
+    - key: schedule[0][start_at]
+      value: 08:00
+      description: начало смены. можно быть null, только если выбран выходной, в ином
+        случае выбросит ошибку
+    - key: schedule[0][end_at]
+      value: 17:00
+      description: Конец смены. Работает по такой же логике как и начало смены
+    - key: schedule[0][work_format]
+      value: "1"
+      description: Офис|Удаленно|Выходной -> 1|2|3
+    - key: schedule[1][day_of_week]
+      value: "2"
+    - key: schedule[1][start_at]
+      value: 08:00
+    - key: schedule[1][end_at]
+      value: 17:00
+    - key: schedule[1][work_format]
+      value: "1"
+    - key: schedule[2][day_of_week]
+      value: "3"
+    - key: schedule[2][start_at]
+      value: 08:00
+    - key: schedule[2][end_at]
+      value: 17:00
+    - key: schedule[2][work_format]
+      value: "1"
+    - key: schedule[3][day_of_week]
+      value: "4"
+    - key: schedule[3][start_at]
+      value: 08:00
+    - key: schedule[3][end_at]
+      value: 17:00
+    - key: schedule[3][work_format]
+      value: "1"
+    - key: schedule[4][day_of_week]
+      value: "5"
+    - key: schedule[4][start_at]
+      value: 08:00
+    - key: schedule[4][end_at]
+      value: 17:00
+    - key: schedule[4][work_format]
+      value: "1"
+    - key: schedule[5][day_of_week]
+      value: "6"
+    - key: schedule[5][start_at]
+      value: 08:00
+    - key: schedule[5][end_at]
+      value: 17:00
+    - key: schedule[5][work_format]
+      value: "3"
+    - key: schedule[6][day_of_week]
+      value: "7"
+    - key: schedule[6][start_at]
+      value: 08:00
+    - key: schedule[6][end_at]
+      value: 17:00
+    - key: schedule[6][work_format]
+      value: "3"
+    - key: cyclic[work_day_count]
+      value: "2"
+      description: количество рабочих дней цикличного графика
+    - key: cyclic[day_off_count]
+      value: "2"
+      description: количество выходных
+    - key: cyclic[start_date]
+      value: 2026-02-02
+      description: Первый выход на работу
+    - key: cyclic[start_at]
+      value: 08:00
+      description: начало рабочего дня
+    - key: cyclic[end_at]
+      value: 17:00
+      description: конец рабочего дня
+    - key: cyclic[work_format]
+      value: "1"
+      description: Офис|Удаленно -> 1|2
+order: 1000

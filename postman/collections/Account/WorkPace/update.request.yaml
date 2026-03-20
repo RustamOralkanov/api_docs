@@ -1,0 +1,15 @@
+$kind: http-request
+name: update
+url: "{{url}}/user/workpace"
+method: PUT
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    user_id: "566"
+    date: 2026-9-03
+    in_at: 08:00
+    out_at: 20:00
+    work_format: "1"
+order: 5470

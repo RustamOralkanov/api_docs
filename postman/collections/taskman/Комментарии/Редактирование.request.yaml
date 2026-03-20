@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{url}}/api/taskman/comment/update"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: comment_id
+      value: "18"
+    - type: text
+      key: text
+      value: testad asd fads
+    - type: text
+      key: users[0]
+      value: "3"
+      disabled: true
+    - type: text
+      key: users[0]
+      value: "1"
+order: 5000

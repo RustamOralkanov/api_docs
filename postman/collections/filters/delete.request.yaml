@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/saved_filters/delete"
+method: DELETE
+headers:
+  accept: application/json
+body:
+  type: urlencoded
+  content:
+    id: "31"
+examples: .resources/delete.resources/examples
+order: 4503414582949418

@@ -1,0 +1,7 @@
+$kind: http-request
+description: Орг структура клиентов
+url: https://dev.zymyran.com/api/midou/org-structure?client_id=326136
+method: GET
+queryParams:
+  client_id: "326136"
+order: 7000

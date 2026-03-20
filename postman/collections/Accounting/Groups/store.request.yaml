@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/accounting/bills/groups"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    name: api based
+    bill_ids[]: "1"
+order: 5000

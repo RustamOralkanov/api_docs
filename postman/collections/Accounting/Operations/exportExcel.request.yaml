@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url}}/accounting/operations/export-excel"
+method: POST
+order: 5000

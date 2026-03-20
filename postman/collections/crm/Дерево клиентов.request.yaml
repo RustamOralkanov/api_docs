@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url}}/crm/clients/clients_tree"
+method: GET
+order: 6000

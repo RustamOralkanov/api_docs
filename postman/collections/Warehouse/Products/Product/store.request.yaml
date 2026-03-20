@@ -1,0 +1,26 @@
+$kind: http-request
+url: "{{url}}/product"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    name[ru]: rus item
+    name[en]: eng item
+    name[kz]: kzt item
+    name[ch]: chi item
+    description[ru]: rus description
+    description[en]: eng description
+    description[kz]: kat description
+    description[ch]: chn description
+    category_id: "3"
+    sku: sku
+    price_retail: "112233"
+    status: "1"
+    brand_id: "1"
+    ean13: ean
+    model: model
+    supplier_id: "1"
+    min_qty: "1"
+order: 4000

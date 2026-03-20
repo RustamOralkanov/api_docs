@@ -1,0 +1,17 @@
+$kind: http-request
+url: "{{url}}/accounting/articles/select-list?article_ids[]=2"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: search
+    value: " в"
+    disabled: true
+    description: поиск по связанным накладным/клиентам (имя/фамилия/компания/ИНН/директор)
+  - key: parent_id
+    value: "0"
+    disabled: true
+    description: страница
+  - key: article_ids[]
+    value: "2"
+order: 5000

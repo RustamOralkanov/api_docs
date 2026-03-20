@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{url}}/promotions/filter_options?param=type"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  param: type
+examples: ./.resources/filterOptions.resources/examples
+order: 8000

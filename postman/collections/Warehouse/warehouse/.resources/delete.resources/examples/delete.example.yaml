@@ -1,0 +1,35 @@
+$kind: http-example
+request:
+  url: "{{url}}/warehouse/delete"
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: urlencoded
+    content:
+      - key: id
+        value: "44"
+        description: обязательне поле
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: nginx/1.29.4
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Powered-By: PHP/7.4.33
+    Cache-Control: no-cache, private
+    Date: Mon, 02 Feb 2026 11:49:24 GMT
+    X-RateLimit-Limit: "60"
+    X-RateLimit-Remaining: "58"
+    phpdebugbar-id: X6b0970babef9d4ec96cc81606d098eed
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: |-
+      {
+          "success": true,
+          "message": "Склад был успешно удалён"
+      }
+order: 1000

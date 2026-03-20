@@ -1,0 +1,4 @@
+$kind: http-request
+url: "{{url}}/warehouse/filter_managers"
+method: GET
+order: 11000

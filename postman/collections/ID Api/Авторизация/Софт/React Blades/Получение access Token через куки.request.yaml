@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/jwt"
+method: POST
+headers:
+  Accept: application/json
+order: 2000

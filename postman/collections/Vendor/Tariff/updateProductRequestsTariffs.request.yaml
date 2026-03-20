@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url}}/vendor/tariff/update-product-requests-tariffs"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: invoice_id
+      value: "3"
+      description: ProductsRequests id
+order: 7000

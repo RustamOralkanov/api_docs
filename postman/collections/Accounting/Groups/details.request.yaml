@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/accounting/bills/groups/details?id=2&sort_field=id&sort_direction\
+  =desc"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  id: "2"
+  sort_field: id
+  sort_direction: desc
+order: 4000

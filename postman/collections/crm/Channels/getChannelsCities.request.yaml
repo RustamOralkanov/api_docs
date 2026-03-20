@@ -1,0 +1,5 @@
+$kind: http-request
+name: getChannelsCities
+url: "{{url}}/crm/leads/get-channels-cities"
+method: GET
+order: 67666117135242

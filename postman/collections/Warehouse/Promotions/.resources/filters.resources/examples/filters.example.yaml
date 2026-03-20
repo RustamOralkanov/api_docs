@@ -1,0 +1,68 @@
+$kind: http-example
+request:
+  url: "{{url}}/promotions/filters"
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: nginx/1.29.2
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Powered-By: PHP/7.4.33
+    Cache-Control: no-cache, private
+    Date: Mon, 08 Dec 2025 10:23:38 GMT
+    X-RateLimit-Limit: "60"
+    X-RateLimit-Remaining: "55"
+    phpdebugbar-id: Xfe66983b916082ab9ff51af53723fd13
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: text
+    content: >-
+      {
+          "success": true,
+          "data": [
+              [
+                  {
+                      "svgIcon": "warehouse",
+                      "title": "Тип",
+                      "name": "type",
+                      "type": "single_select",
+                      "request": {
+                          "url": "/api/promotions/filter_options?param=type",
+                          "requiredParams": [],
+                          "searchParamName": "",
+                          "isRepeatRequest": false
+                      }
+                  },
+                  {
+                      "svgIcon": "warehouse",
+                      "title": "Тип скидки",
+                      "name": "discount_type",
+                      "type": "single_select",
+                      "request": {
+                          "url": "/api/promotions/filter_options?param=discount_type",
+                          "requiredParams": [],
+                          "searchParamName": "",
+                          "isRepeatRequest": false
+                      }
+                  },
+                  {
+                      "svgIcon": "warehouse",
+                      "title": "Промокод",
+                      "name": "has_code",
+                      "type": "single_select",
+                      "request": {
+                          "url": "/api/promotions/filter_options?param=promocode",
+                          "requiredParams": [],
+                          "searchParamName": "",
+                          "isRepeatRequest": false
+                      }
+                  }
+              ]
+          ]
+      }
+order: 1000

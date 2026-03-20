@@ -1,0 +1,57 @@
+$kind: http-request
+url: "{{url}}/accounting/operations?limit=2&sort_direction=desc&sort_field=total"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: date_from
+    value: 2025-11-17
+    disabled: true
+    description: Фильтрация "Дата"
+  - key: date_to
+    value: 2025-11-17
+    disabled: true
+    description: Фильтрация "Дата"
+  - key: bill_ids[]
+    value: "1"
+    disabled: true
+    description: Фильтрация "Счет"
+  - key: types[]
+    value: "2"
+    disabled: true
+    description: Фильтрация "Тип операции"
+  - key: user_ids[]
+    value: "566"
+    disabled: true
+    description: Фильтрация "Сотрудник"
+  - key: article_ids[]
+    value: "1"
+    disabled: true
+    description: Фильтрация "Статьи"
+  - key: smart
+    value: "1265000"
+    disabled: true
+    description: поиск по ID операции, сумме (total) или фрагменту комментария
+      (регистр не важен).
+  - key: smart_company
+    value: Тестовый объект
+    disabled: true
+    description: поиск по связанным накладным/клиентам (имя/фамилия/компания/ИНН/директор)
+  - key: state
+    value: active
+    disabled: true
+    description: active/deleted
+  - key: page
+    value: "1"
+    disabled: true
+    description: страница
+  - key: limit
+    value: "2"
+    description: количетсво на странице
+  - key: sort_direction
+    value: desc
+    description: asc/desc
+  - key: sort_field
+    value: total
+    description: id/total
+order: 1000

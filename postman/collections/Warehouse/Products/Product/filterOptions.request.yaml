@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/product/filter_options?param=missing_data"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  param: missing_data
+order: 12000

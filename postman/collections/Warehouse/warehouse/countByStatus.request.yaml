@@ -1,0 +1,41 @@
+$kind: http-request
+url: "{{url}}/warehouse/count-by-status"
+method: GET
+queryParams:
+  - key: id
+    value: "1"
+    disabled: true
+    description: id склада
+  - key: smart
+    value: основные средства
+    disabled: true
+    description: поиск по имени
+  - key: city
+    value: "1"
+    disabled: true
+    description: id города
+  - key: cashier
+    value: ""
+    disabled: true
+    description: id кассира
+  - key: warehouse_manager
+    value: "566"
+    disabled: true
+    description: id менеджера
+  - key: permission
+    value: "0"
+    disabled: true
+    description: "тип доступа: 1, 2 или 0"
+  - key: parent_id
+    value: "3"
+    disabled: true
+    description: id родителя
+  - key: is_dynamic
+    value: "0"
+    disabled: true
+    description: булевое поле is_dynamic
+  - key: show_leftovers
+    value: "0"
+    disabled: true
+    description: булевое поле "показывать остатки"
+order: 4000

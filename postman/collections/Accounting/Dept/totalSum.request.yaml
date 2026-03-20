@@ -1,0 +1,29 @@
+$kind: http-request
+url: "{{url}}/accounting/debt/total-sum"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: client_ids[]
+    value: "5"
+    disabled: true
+    description: id клиента
+  - key: debt_date
+    value: 2026-01-02
+    disabled: true
+    description: Дата возрата долга
+  - key: date_completed
+    value: 2026-01-01
+    disabled: true
+    description: Дата отпуска накладной
+  - key: postponed
+    value: "1"
+    disabled: true
+    description: 1 или 0. При 1 знак <, при 0 знак >= debt_date
+  - key: channel_ids[]
+    value: "1"
+    disabled: true
+  - key: manager_ids[]
+    value: "566"
+    disabled: true
+order: 3000

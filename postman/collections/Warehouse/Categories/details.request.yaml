@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/category/details?id=3"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  id: "3"
+order: 9000

@@ -1,0 +1,3 @@
+# Postman files to ignore
+.postman/config.json
+.postman/resources.yaml

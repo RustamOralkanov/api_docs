@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/filter?board_id=4&page=3"
+method: GET
+queryParams:
+  - key: board_id
+    value: "4"
+  - key: watchers[0]
+    value: "3"
+    disabled: true
+  - key: search
+    value: test
+    disabled: true
+  - key: performers[0]
+    value: "160"
+    disabled: true
+  - key: steps[0]
+    value: "155"
+    disabled: true
+  - key: page
+    value: "3"
+order: 11000

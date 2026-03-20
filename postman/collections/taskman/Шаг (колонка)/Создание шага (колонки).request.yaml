@@ -1,0 +1,15 @@
+$kind: http-request
+url: "{{url}}/api/taskman/step"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: "3242"
+      description: Обзятальный параметр. Название шага(колонки)
+    - type: text
+      key: board_id
+      value: "52"
+      description: Обязательный парамтр. В какой доске создается шаг
+order: 1000

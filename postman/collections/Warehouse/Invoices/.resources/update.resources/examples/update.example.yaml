@@ -1,0 +1,191 @@
+$kind: http-example
+request:
+  url: "{{url}}/invoice/update"
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: json
+    content: |
+      {
+          "id": 289674,
+        "manager_id": 547,
+        "client_id": 1,
+        "service_point": 2,
+        "shipment_type": 2,
+        "shipment_date": "2026-02-10",
+        "shipment_point": 2,
+        "shipment_urgency": 0,
+        "with_docs": 1,
+        "payments_method": 1,
+        "sale_channel": 1,
+        "type": 1,
+        "country_id": 1,
+        "city_id": 1,
+        "products": [
+          { "id": 5, "qty": 2, "price": 112233, "discount": 0 }
+        ]
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: nginx/1.29.5
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Powered-By: PHP/7.4.33
+    Cache-Control: no-cache, private
+    Date: Mon, 09 Feb 2026 08:42:30 GMT
+    X-RateLimit-Limit: "60"
+    X-RateLimit-Remaining: "39"
+    phpdebugbar-id: Xcc09c38cbd5eb0e0b1fadeeb871b55c5
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: json
+    content: >-
+      {
+          "success": true,
+          "invoice": {
+              "id": 289674,
+              "invoice_id": "289672-1",
+              "type": {
+                  "id": 2,
+                  "name": "Возвратная"
+              },
+              "status": {
+                  "id": 1,
+                  "name": "В ожидании"
+              },
+              "sum": null,
+              "items_qty": 2,
+              "sku_qty": 1,
+              "channel": "Магазин",
+              "manager": {
+                  "id": 547,
+                  "name": "Хюмейра ",
+                  "firstname": "Хюмейра",
+                  "surname": null,
+                  "photo": null,
+                  "channel": "Не относится к отделу",
+                  "channel_id": null,
+                  "link": "http://localhost:8000/user-account/users/view/547"
+              },
+              "client": null,
+              "created_at": "2025-11-03T07:15:38.000000Z",
+              "via": "Zymyran Desktop",
+              "urgency": false,
+              "is_leave": 0,
+              "city": {
+                  "id": 1,
+                  "name": "Алматы"
+              },
+              "courier": null,
+              "print_links": {
+                  "barcode": "http://localhost:8000/service/warehouse/products/requests/print/barcodes/sku/289674",
+                  "xlsx": "http://localhost:8000/service/warehouse/products/requests/invoice/excel/289672-1",
+                  "with_warranty": "http://localhost:8000/service/warehouse/products/requests/invoice/289672-1?talon=1",
+                  "without_warranty": "http://localhost:8000/service/warehouse/products/requests/invoice/289672-1?talon=0",
+                  "contract": "http://localhost:8000/service/warehouse/products/requests/contract/289672-1"
+              }
+          },
+          "detail": {
+              "id": 289674,
+              "invoice_id": "289672-1",
+              "service_point": {
+                  "id": 2,
+                  "name": "Магазин"
+              },
+              "type": {
+                  "id": 2,
+                  "name": "Возвратная"
+              },
+              "docs": true,
+              "status": {
+                  "id": 1,
+                  "name": "В ожидании"
+              },
+              "sum": "1800",
+              "items_qty": 2,
+              "boxes": null,
+              "sku_qty": 1,
+              "channel": {
+                  "id": 1,
+                  "name": "Магазин"
+              },
+              "manager": {
+                  "id": 547,
+                  "name": "Хюмейра ",
+                  "firstname": "Хюмейра",
+                  "surname": null,
+                  "photo": null,
+                  "channel": "Не относится к отделу",
+                  "channel_id": null,
+                  "link": "http://localhost:8000/user-account/users/view/547"
+              },
+              "client": {
+                  "id": 1,
+                  "name": "Клиент",
+                  "surname": "Клиентов",
+                  "phone": "+77776663355",
+                  "email": null,
+                  "created_at": "2021-11-30T13:29:52.000000Z",
+                  "deals_qty": 42
+              },
+              "created_at": "2025-11-03T07:15:38.000000Z",
+              "via": "Zymyran Desktop",
+              "urgency": false,
+              "is_leave": 0,
+              "from": {
+                  "id": 2,
+                  "name": "Магазин"
+              },
+              "shipment_type": {
+                  "id": 2,
+                  "name": "Самовывоз"
+              },
+              "shipment_address": "32к32",
+              "comment": "мвиви",
+              "print_links": {
+                  "barcode": "http://localhost:8000/service/warehouse/products/requests/print/barcodes/sku/289674",
+                  "xlsx": "http://localhost:8000/service/warehouse/products/requests/invoice/excel/289672-1",
+                  "with_warranty": "http://localhost:8000/service/warehouse/products/requests/invoice/289672-1?talon=1",
+                  "without_warranty": "http://localhost:8000/service/warehouse/products/requests/invoice/289672-1?talon=0",
+                  "contract": "http://localhost:8000/service/warehouse/products/requests/contract/289672-1"
+              },
+              "city_id": {
+                  "id": 1,
+                  "name": "Алматы"
+              },
+              "country_id": 1,
+              "courier": null,
+              "company": null,
+              "shipment_date": "2026-02-10T00:00:00.000000Z",
+              "request_number": null,
+              "debt_return_date": null,
+              "payments_method": {
+                  "id": 1,
+                  "name": "Оплата картой"
+              },
+              "return_type": {
+                  "id": 1,
+                  "name": "С водителем"
+              },
+              "shipment_urgency": false,
+              "client_comments": null,
+              "can_return": false,
+              "can_exchange": false,
+              "products": [
+                  {
+                      "id": 5,
+                      "photo": "https://cdn.zymyran.com/storage/warehouse/products/images/5/150_VO3oJEfpUNEnOJGG9KEY051dmQcdR8Y87ATcUfzu.jpg",
+                      "name": "Стакан фарфоровый 125 мл",
+                      "sku": "9301368",
+                      "price": 900,
+                      "discount": 0,
+                      "qty": 2
+                  }
+              ]
+          }
+      }
+order: 1000

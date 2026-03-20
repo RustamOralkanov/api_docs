@@ -1,0 +1,20 @@
+$kind: http-request
+name: selectList
+url: "{{url}}/crm/leads/select-list?page=1&limit=10"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: page
+    value: "1"
+  - key: limit
+    value: "10"
+  - key: search
+    value: brand new person
+    disabled: true
+    description: поиск по title & id
+  - key: client_id
+    value: "2"
+    disabled: true
+    description: поиск по id клиента
+order: 4111257698304783

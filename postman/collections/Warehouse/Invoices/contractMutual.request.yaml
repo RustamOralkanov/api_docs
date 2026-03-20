@@ -1,0 +1,15 @@
+$kind: http-request
+description: "# Создание общего договора нескольких накладных"
+url: "{{url}}/invoice/contract_mutual"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: ids[]
+      value: "1"
+      description: product request id
+    - key: ids[]
+      value: "2"
+order: 35000

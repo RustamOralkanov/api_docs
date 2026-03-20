@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url}}/user/schedule/time?user_ids[]=566"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: user_ids[]
+    value: "566"
+  - key: user_ids[]
+    value: "1"
+    disabled: true
+order: 2000

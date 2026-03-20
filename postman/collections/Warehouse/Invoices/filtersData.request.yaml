@@ -1,0 +1,15 @@
+$kind: http-request
+description: "# Создание общего договора нескольких накладных"
+url: "{{url}}/invoice/filter_data?param=statuses"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  param: statuses
+body:
+  type: urlencoded
+  content:
+    - key: ids[]
+      value: "5"
+      description: product request id
+order: 37000

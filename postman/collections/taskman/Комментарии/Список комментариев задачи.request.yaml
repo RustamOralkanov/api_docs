@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/api/taskman/comment?task_id=3&parent_id=11"
+method: GET
+queryParams:
+  task_id: "3"
+  parent_id: "11"
+body:
+  type: formdata
+  content: []
+order: 2000

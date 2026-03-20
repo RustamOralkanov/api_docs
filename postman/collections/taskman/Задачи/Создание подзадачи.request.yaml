@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/subtask"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: test
+    - type: text
+      key: parent_id
+      value: "5"
+    - type: text
+      key: board_id
+      value: "40"
+order: 16000

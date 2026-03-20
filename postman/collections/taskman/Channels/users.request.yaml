@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url}}/taskman/channels/users?board_id=19"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: id
+    value: "1"
+    disabled: true
+  - key: board_id
+    value: "19"
+order: 2000

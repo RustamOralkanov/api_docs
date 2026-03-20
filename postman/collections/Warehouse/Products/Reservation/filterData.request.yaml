@@ -1,0 +1,7 @@
+$kind: http-request
+name: filterData
+url: "{{url}}/product/reservations/filter_data?param=channels"
+method: GET
+queryParams:
+  param: channels
+order: 1305615270583271

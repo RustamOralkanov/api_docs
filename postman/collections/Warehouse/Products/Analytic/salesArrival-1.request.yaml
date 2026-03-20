@@ -1,0 +1,10 @@
+$kind: http-request
+name: salesArrival
+url: "{{url}}/product/analytic/sales_arrival?id=5&city_id=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  id: "5"
+  city_id: "1"
+order: 91229937206227

@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/category/photo"
+method: DELETE
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    id: "2"
+order: 2000

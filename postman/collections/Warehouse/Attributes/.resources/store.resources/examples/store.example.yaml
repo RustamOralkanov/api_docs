@@ -1,0 +1,87 @@
+$kind: http-example
+request:
+  url: "{{url}}/products/category/attribute"
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: urlencoded
+    content:
+      - key: parent_id
+        value: "0"
+        description: Родитель атрибута. Если нет - 0
+      - key: category_id
+        value: "4"
+        description: id категории
+      - key: name
+        value: api based attribute
+        description: название категории
+      - key: description
+        value: description
+        description: Описание категории. Необязательное поле
+      - key: position
+        value: "1"
+        description: Позиция атрибута
+      - key: is_show_filter
+        value: "1"
+        description: "Показывать ли в магазине. "
+      - key: kind
+        value: color
+        description: тип атрибута. Необязательный параметр
+      - key: measurement_unit
+        value: бар
+        description: единица измерения. Необязательный параметр
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    - key: Server
+      value: nginx
+    - key: Date
+      value: Fri, 12 Dec 2025 04:07:51 GMT
+    - key: Content-Type
+      value: application/json
+    - key: Transfer-Encoding
+      value: chunked
+    - key: Connection
+      value: keep-alive
+    - key: Vary
+      value: Authorization
+    - key: Cache-Control
+      value: private, must-revalidate
+    - key: pragma
+      value: no-cache
+    - key: expires
+      value: "-1"
+    - key: X-CSRF-TOKEN
+      value: IKx2pUAauqs5jX2lkGjhU9sXXMx3qltAs7R7axP2
+    - key: Access-Control-Allow-Origin
+      value: "*"
+    - key: Set-Cookie
+      value: XSRF-TOKEN=eyJpdiI6IlhXOTZwV083SXNsZWZQbklkTzNSanc9PSIsInZhbHVlIjoiYXpLdW5NMVl3SUE5MVJCeFkvaHBYOHhoZ2VmRUM5MnIySkpMYnJOYjhyL2lDREJWOFEzVUtFc2JneUhUQk5vTFNOZWZvRFZRVmdYTExsWHlCcGY2bVErd1ZodVpka09McGt2K1hpenlBVWsyM1JTNGdRUWEwckE2emwxa0ZpR3oiLCJtYWMiOiI1NzU2MzBhNGE2ZGY0ZTA0MDAwZTMyMTQxZjNlZTE3YTdkNDgxYjY0Y2M0YjQzZWI2YjQ3ZDBhYTdkN2QzYTI2IiwidGFnIjoiIn0%3D;
+        expires=Fri, 12-Dec-2025 06:07:51 GMT; Max-Age=7200; path=/;
+        samesite=lax
+    - key: Set-Cookie
+      value: zymyrancloud_session=eyJpdiI6InBqeVF1WUViRGdsOGxDOTVpckIrZmc9PSIsInZhbHVlIjoiY2Fnb3RvWHh3S04rZ0JVSWJCeCs0VVhYaUM3ZHRwOG9HUU9aUmRkOTR4bTFrSDlic0lnOXIvc1NvQ0lTcEhRclN2TjRSMEtWNERZMXBUQmR3eHBOME5wM000MmdCVmlzVkdGZ0ZvMmFJbVJieWVyaVErek1KR003NVBSVCtLeDciLCJtYWMiOiJlN2NlNjMzYzZmZDdhM2VhNDUzNTBiOGIwNWY2Mzc1Mzc0NjRjMzU5ZDRhNDhlMTlmYjA0OWI5OGJiYjliNGQ0IiwidGFnIjoiIn0%3D;
+        expires=Fri, 12-Dec-2025 06:07:51 GMT; Max-Age=7200; path=/; httponly;
+        samesite=lax
+    - key: Content-Encoding
+      value: gzip
+  body:
+    type: text
+    content: |-
+      {
+          "name": "api based attribute",
+          "parent_id": 0,
+          "category_id": 4,
+          "position": 1,
+          "description": "description",
+          "is_show_filter": true,
+          "kind": "color",
+          "type": "array:colors",
+          "measurement_unit": "бар",
+          "updated_at": "2025-12-12T04:07:51.000000Z",
+          "created_at": "2025-12-12T04:07:51.000000Z",
+          "id": 2
+      }
+order: 1000

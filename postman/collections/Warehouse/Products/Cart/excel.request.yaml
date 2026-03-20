@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/product/cart/excel"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    product_id: "5"
+order: 3000

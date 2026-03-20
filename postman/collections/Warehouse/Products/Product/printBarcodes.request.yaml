@@ -1,0 +1,21 @@
+$kind: http-request
+url: "{{url}}/product/print-barcodes?type=sku&ids[]=5&display_price=1&display_b\
+  rand=1&display_sku=1&display_date=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: type
+    value: sku
+    description: sku/ean    default=sku
+  - key: ids[]
+    value: "5"
+  - key: display_price
+    value: "1"
+  - key: display_brand
+    value: "1"
+  - key: display_sku
+    value: "1"
+  - key: display_date
+    value: "1"
+order: 11000

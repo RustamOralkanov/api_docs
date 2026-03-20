@@ -1,0 +1,5 @@
+$kind: http-request
+description: Получение данных определенного товара по ID
+url: https://dev.zymyran.com/api/midou/products/1
+method: GET
+order: 4000

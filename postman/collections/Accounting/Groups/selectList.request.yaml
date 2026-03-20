@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{url}}/accounting/bills/groups/select-list?page=1&limit=20"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: search
+    value: быт
+    disabled: true
+  - key: page
+    value: "1"
+  - key: limit
+    value: "20"
+order: 3000

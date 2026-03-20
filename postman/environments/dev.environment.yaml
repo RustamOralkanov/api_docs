@@ -1,0 +1,21 @@
+name: dev
+values:
+  - key: url
+    value: 'https://dev.zymyran.com/api'
+    enabled: true
+  - key: idToken
+    value: ''
+    enabled: true
+  - key: accessToken
+    value: ''
+    enabled: true
+  - key: accessTokenExpiresAt
+    value: ''
+    enabled: true
+  - key: refreshToken
+    value: ''
+    enabled: true
+  - key: refreshTokenExpiresAt
+    value: ''
+    enabled: true
+color: 180

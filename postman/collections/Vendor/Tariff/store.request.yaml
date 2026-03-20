@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{url}}/vendor/tariff/tariffs"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: name
+      value: api based tariff
+    - key: price
+      value: ""
+      description: Цена может быть null для типов
+    - key: vendor_id
+      value: "1"
+    - key: parent_id
+      value: ""
+      description: Может быть null или ссылка на существующий тариф
+order: 2000

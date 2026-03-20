@@ -1,0 +1,93 @@
+$kind: http-example
+request:
+  url: "{{url}}/promotions/create"
+  method: POST
+  headers:
+    Accept: application/json
+  body:
+    type: urlencoded
+    content:
+      - key: name
+        value: api based promo
+        description: required
+      - key: purpose
+        value: "1"
+        description: required. 1 or 2
+      - key: start_at
+        value: 01/01/2025 00:00:00
+        description: required. Type date
+      - key: end_at
+        value: 01/01/2027 00:00:00
+        description: required. Type date
+      - key: type
+        value: "1"
+        description: required. 1 = products, 2 = categories, 3 = all products
+      - key: status
+        value: "1"
+        description: boolean, default true
+      - key: discount[type]
+        value: price
+        description: price or persent
+      - key: discount[price]
+        value: "500"
+        description: if price chosen
+      - key: discount[persent]
+        value: "10"
+        disabled: true
+        description: if persent chosen
+      - key: products[]
+        value: "5"
+        description: product
+      - key: products[]
+        value: "6"
+        description: product
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: nginx/1.29.2
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Powered-By: PHP/7.4.33
+    Cache-Control: no-cache, private
+    Date: Mon, 08 Dec 2025 09:03:04 GMT
+    X-RateLimit-Limit: "60"
+    X-RateLimit-Remaining: "59"
+    phpdebugbar-id: X40aa6a8de8270eddbcc39816bff58b31
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: text
+    content: >-
+      {
+          "id": 5,
+          "name": "api based promo",
+          "start_at": "2024-12-31T19:00:00.000000Z",
+          "end_at": "2026-12-31T19:00:00.000000Z",
+          "purpose": "Для клиентов",
+          "type": "На товары",
+          "discount": {
+              "type": "Ценовая",
+              "value": 500
+          },
+          "promocode": null,
+          "products": [
+              {
+                  "id": 5,
+                  "name": "product1",
+                  "sku": "test",
+                  "link": "http://localhost:8000/service/warehouse/products/view/5",
+                  "photo": "http://localhost:8000/assets/media/product/no-image-ru.jpg"
+              },
+              {
+                  "id": 6,
+                  "name": "product2",
+                  "sku": "testtest",
+                  "link": "http://localhost:8000/service/warehouse/products/view/6",
+                  "photo": "http://localhost:8000/assets/media/product/no-image-ru.jpg"
+              }
+          ],
+          "exclude_products": [],
+          "categories": null
+      }
+order: 1000

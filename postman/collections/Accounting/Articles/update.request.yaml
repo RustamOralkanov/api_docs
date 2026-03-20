@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{url}}/accounting/articles"
+method: PUT
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: id
+      value: "118"
+    - key: name
+      value: 1.1.100 api test
+    - key: parent_id
+      value: "3"
+    - key: warehouse_id
+      value: ""
+      disabled: true
+examples: ./.resources/update.resources/examples
+order: 3000

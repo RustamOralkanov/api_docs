@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/taskman/board/users?board_id=6"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  board_id: "6"
+order: 4000

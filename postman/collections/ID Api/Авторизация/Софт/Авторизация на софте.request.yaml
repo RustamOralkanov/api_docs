@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/api/authorize"
+method: POST
+queryParams:
+  - key: user
+    value: null
+    disabled: true
+order: 2000

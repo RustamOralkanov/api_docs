@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/warehouse/channels_with_city?id=1"
+method: GET
+queryParams:
+  id: "1"
+order: 13000

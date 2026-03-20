@@ -1,0 +1,15 @@
+$kind: http-request
+name: send
+url: "{{url}}/user/workpace"
+method: POST
+body:
+  type: urlencoded
+  content:
+    - key: lat
+      value: "43.2825429"
+    - key: lon
+      value: "76.8908866"
+    - key: type
+      value: in
+      description: in|out
+order: 1000

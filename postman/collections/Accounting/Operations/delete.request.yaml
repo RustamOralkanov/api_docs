@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/accounting/operations"
+method: DELETE
+body:
+  type: urlencoded
+  content:
+    id: "3924"
+order: 8000

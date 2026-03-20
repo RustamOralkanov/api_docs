@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{url}}/products/category/attribute?category_id=4&product_id=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: category_id
+    value: "4"
+    description: Для поиска
+  - key: product_id
+    value: "1"
+order: 2000

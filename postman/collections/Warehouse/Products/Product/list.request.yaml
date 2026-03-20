@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{url}}/product/list?missing_data=marketplace_1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: search
+    value: product1
+    disabled: true
+  - key: exclude_category_ids[]
+    value: "3"
+    disabled: true
+  - key: warehouse_id
+    value: null
+    disabled: true
+  - key: missing_data
+    value: marketplace_1
+order: 3000

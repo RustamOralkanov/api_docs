@@ -1,0 +1,37 @@
+$kind: http-request
+url: "{{url}}/warehouse/update"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: id
+      value: "33"
+      description: обязательне поле
+    - key: name[name_ru]
+      value: asd new
+    - key: name[name_kz]
+      value: sd new
+    - key: name[name_en]
+      value: s new
+    - key: name[name_ch]
+      value: d new
+    - key: parent_id
+      value: "0"
+    - key: city_id
+      value: "1"
+    - key: address
+      value: asdasdsaads
+    - key: status
+      value: "1"
+    - key: permission
+      value: "1"
+    - key: show_leftovers
+      value: "1"
+    - key: worker_ids[]
+      value: "1"
+    - key: type
+      value: "1"
+examples: ./.resources/update.resources/examples
+order: 6000

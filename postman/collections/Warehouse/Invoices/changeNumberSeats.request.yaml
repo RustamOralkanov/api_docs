@@ -1,0 +1,12 @@
+$kind: http-request
+description: "# Создание общего договора нескольких накладных"
+url: "{{url}}/invoice/change_number_seats"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    id: "5"
+    boxes_qty: "1"
+order: 38000

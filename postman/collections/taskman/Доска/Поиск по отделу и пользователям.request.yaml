@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/api/taskman/channels/channels_with_users?search=ма"
+method: GET
+queryParams:
+  search: ма
+order: 5000

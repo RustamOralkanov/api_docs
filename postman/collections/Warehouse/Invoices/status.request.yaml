@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/invoice/status"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: search
+    value: product1
+    disabled: true
+order: 5000

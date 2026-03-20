@@ -1,0 +1,191 @@
+$kind: http-example
+request:
+  url: "{{url}}/api/notifications/channel?id=1&page=1&limit=15"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    id: "1"
+    page: "1"
+    limit: "15"
+response:
+  statusCode: 200
+  statusText: OK
+  headers:
+    Server: nginx/1.29.2
+    Content-Type: application/json
+    Transfer-Encoding: chunked
+    Connection: keep-alive
+    X-Powered-By: PHP/7.4.33
+    Cache-Control: no-cache, private
+    Date: Mon, 08 Dec 2025 04:20:26 GMT
+    X-RateLimit-Limit: "60"
+    X-RateLimit-Remaining: "59"
+    phpdebugbar-id: Xd0c9472bea0de9e256c427b96003f14d
+    Access-Control-Allow-Origin: "*"
+  body:
+    type: text
+    content: >-
+      {
+          "data": [
+              {
+                  "id": 3791,
+                  "title": "Demo notification 15",
+                  "body": "Sample body 16",
+                  "link_url": null,
+                  "read_at": null,
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3792,
+                  "title": "Demo notification 17",
+                  "body": "Sample body 18",
+                  "link_url": null,
+                  "read_at": null,
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3793,
+                  "title": "Demo notification 19",
+                  "body": "Sample body 20",
+                  "link_url": null,
+                  "read_at": null,
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3794,
+                  "title": "Demo notification 21",
+                  "body": "Sample body 22",
+                  "link_url": null,
+                  "read_at": null,
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3795,
+                  "title": "Demo notification 23",
+                  "body": "Sample body 24",
+                  "link_url": null,
+                  "read_at": null,
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3796,
+                  "title": "Demo notification 25",
+                  "body": "Sample body 26",
+                  "link_url": null,
+                  "read_at": null,
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3797,
+                  "title": "Demo notification 27",
+                  "body": "Sample body 28",
+                  "link_url": null,
+                  "read_at": null,
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3798,
+                  "title": "Demo notification 29",
+                  "body": "Sample body 30",
+                  "link_url": null,
+                  "read_at": null,
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3784,
+                  "title": "Demo notification 01",
+                  "body": "Sample body 02",
+                  "link_url": null,
+                  "read_at": "2025-12-08T04:19:19.000000Z",
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3785,
+                  "title": "Demo notification 03",
+                  "body": "Sample body 04",
+                  "link_url": null,
+                  "read_at": "2025-12-08T04:19:19.000000Z",
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3786,
+                  "title": "Demo notification 05",
+                  "body": "Sample body 06",
+                  "link_url": null,
+                  "read_at": "2025-12-08T04:19:19.000000Z",
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3787,
+                  "title": "Demo notification 07",
+                  "body": "Sample body 08",
+                  "link_url": null,
+                  "read_at": "2025-12-08T04:19:19.000000Z",
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3788,
+                  "title": "Demo notification 09",
+                  "body": "Sample body 10",
+                  "link_url": null,
+                  "read_at": "2025-12-08T04:19:19.000000Z",
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3789,
+                  "title": "Demo notification 11",
+                  "body": "Sample body 12",
+                  "link_url": null,
+                  "read_at": "2025-12-08T04:19:19.000000Z",
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              },
+              {
+                  "id": 3790,
+                  "title": "Demo notification 13",
+                  "body": "Sample body 14",
+                  "link_url": null,
+                  "read_at": "2025-12-08T04:19:19.000000Z",
+                  "created_at": "2025-12-05T01:38:34.000000Z"
+              }
+          ],
+          "links": {
+              "first": "http://localhost:8000/api/notifications/channel?page=1",
+              "last": "http://localhost:8000/api/notifications/channel?page=2",
+              "prev": null,
+              "next": "http://localhost:8000/api/notifications/channel?page=2"
+          },
+          "meta": {
+              "current_page": 1,
+              "from": 1,
+              "last_page": 2,
+              "links": [
+                  {
+                      "url": null,
+                      "label": "pagination.previous",
+                      "active": false
+                  },
+                  {
+                      "url": "http://localhost:8000/api/notifications/channel?page=1",
+                      "label": "1",
+                      "active": true
+                  },
+                  {
+                      "url": "http://localhost:8000/api/notifications/channel?page=2",
+                      "label": "2",
+                      "active": false
+                  },
+                  {
+                      "url": "http://localhost:8000/api/notifications/channel?page=2",
+                      "label": "pagination.next",
+                      "active": false
+                  }
+              ],
+              "path": "http://localhost:8000/api/notifications/channel",
+              "per_page": 15,
+              "to": 15,
+              "total": 16
+          },
+          "success": true
+      }
+order: 1000

@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/accounting/bills/groups/total-sum/summary"
+method: GET
+headers:
+  Accept: application/json
+order: 2000

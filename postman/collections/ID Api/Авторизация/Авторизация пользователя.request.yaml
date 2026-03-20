@@ -1,0 +1,13 @@
+$kind: http-request
+url: https://id.zymyran.com/api/login
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: email
+      value: topatayev.a@yiwumart.org
+    - type: text
+      key: password
+      value: topatayev.a@yiwumart.org
+order: 3000

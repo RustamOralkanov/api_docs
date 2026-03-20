@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/category/move"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    id: "6"
+    position: "3"
+order: 6000

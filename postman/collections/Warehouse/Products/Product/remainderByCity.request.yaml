@@ -1,0 +1,8 @@
+$kind: http-request
+name: remainderByCity
+url: "{{url}}/product/remainder-by-city?id=5"
+method: GET
+queryParams:
+  - key: id
+    value: "5"
+order: 2562715226739763

@@ -1,0 +1,55 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/update"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: task_id
+      value: "33"
+      description: Обязательный параметр. Id задачи
+    - type: text
+      key: name
+      value: name
+      description: Обязательный параметр. Название задачи
+    - type: text
+      key: description
+      value: description
+      description: Обязательный параметр. Описание задачи
+      disabled: true
+    - type: text
+      key: performers[0]
+      value: "159"
+      description: Обязательный параметр. Массив id пользователей на которых назначена
+        задача
+      disabled: true
+    - type: text
+      key: watchers[0]
+      value: "160"
+      description: Обязательный параметр. Массив id наблюдателей задачи.
+      disabled: true
+    - type: text
+      key: step_id
+      value: "138"
+      description: Обязательный параметр. Id шага (колонки)
+      disabled: true
+    - type: text
+      key: deadline
+      value: 2024-06-24 12:00:00
+      description: >
+        Необязательный параметр. Крайний срок выполнения задачи. Формат
+        YYYY-MM-DD h:i:s
+      disabled: true
+    - type: text
+      key: performers[1]
+      value: "125"
+      disabled: true
+    - type: text
+      key: start_at
+      value: 2024-06-24 12:00:00
+      disabled: true
+    - type: text
+      key: end_at
+      value: 2024-06-27 12:00:00
+      disabled: true
+order: 2000

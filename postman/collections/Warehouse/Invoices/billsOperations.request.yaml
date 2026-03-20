@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/invoice/bills_operations?invoice_id=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  invoice_id: "1"
+order: 6000

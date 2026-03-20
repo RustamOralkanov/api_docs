@@ -1,0 +1,25 @@
+$kind: http-request
+url: https://kaspi.kz/yml/creview/rest/misc/product/3601448/reviews?orderCode&limit=9&page=0&id=all&sort
+method: GET
+headers:
+  - key: Host
+    value: kaspi.kz
+  - key: Referer
+    value: https://kaspi.kz/shop/p/leadbros-xqg60-1017p-chernyi-112420396/?c=750000000
+  - key: X-Ks-City
+    value: "750000000"
+  - key: User-Agent
+    value: "{{$randomUserAgent}}"
+  - key: ""
+    value: ""
+    disabled: true
+queryParams:
+  orderCode: null
+  limit: "9"
+  page: "0"
+  id: all
+  sort: null
+settings:
+  disabledSystemHeaders:
+    - user-agent
+order: 3000

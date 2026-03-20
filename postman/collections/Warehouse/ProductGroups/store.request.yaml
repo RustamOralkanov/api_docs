@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/product-groups"
+method: POST
+body:
+  type: urlencoded
+  content:
+    type_id: "1"
+    name: Группа 1
+    products[]: "5"
+order: 5000

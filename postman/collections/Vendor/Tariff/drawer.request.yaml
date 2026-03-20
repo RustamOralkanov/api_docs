@@ -1,0 +1,9 @@
+$kind: http-request
+name: drawer
+url: "{{url}}/vendor/tariff/drawer?invoice_id=289687"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  invoice_id: "289687"
+order: 6000

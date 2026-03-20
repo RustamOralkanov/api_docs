@@ -1,0 +1,15 @@
+$kind: http-request
+description: "# Создание общего договора нескольких накладных"
+url: "{{url}}/invoice/change_leave"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: id
+      value: "1"
+      description: product request id
+    - key: leave_id
+      value: "1"
+order: 34000

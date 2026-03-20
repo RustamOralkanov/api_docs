@@ -1,0 +1,7 @@
+$kind: http-request
+description: Все склады пользователя с сопутствующими товарами и их остатками
+url: https://dev.zymyran.com/api/midou/warehouse?client_id=1
+method: GET
+queryParams:
+  client_id: "1"
+order: 6000

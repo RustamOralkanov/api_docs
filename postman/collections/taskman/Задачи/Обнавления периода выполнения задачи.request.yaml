@@ -1,0 +1,16 @@
+$kind: http-request
+url: "{{url}}/api/taskman/task/date_period"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: task_id
+      value: "3"
+    - type: text
+      key: start_at
+      value: 2024-06-24 12:00:00
+    - type: text
+      key: end_at
+      value: 2024-06-29 12:00:00
+order: 13000

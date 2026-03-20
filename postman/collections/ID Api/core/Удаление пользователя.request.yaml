@@ -1,0 +1,16 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/client/user/fired
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: client_id
+      value: "15"
+    - type: text
+      key: email
+      value: test@mail.ru
+    - type: text
+      key: client_secret
+      value: Y4Fqeid3dDx9UTcHiZFCsipIh9XQo1YYmVOGYE0Q
+order: 3000

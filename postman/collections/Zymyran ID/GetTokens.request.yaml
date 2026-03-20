@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url}}/notifications/channels"
+method: GET
+headers:
+  Accept: application/json
+examples: ./.resources/GetTokens.resources/examples
+order: 1000

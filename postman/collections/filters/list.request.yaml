@@ -1,0 +1,7 @@
+$kind: http-request
+name: list
+url: "{{url}}/saved_filters/list?route=service.warehouse.products"
+method: GET
+queryParams:
+  route: service.warehouse.products
+order: 4463186088224036

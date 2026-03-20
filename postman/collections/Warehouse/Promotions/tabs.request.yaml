@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{url}}/promotions/tabs"
+method: GET
+headers:
+  Accept: application/json
+examples: ./.resources/tabs.resources/examples
+order: 6000

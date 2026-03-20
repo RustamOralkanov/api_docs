@@ -1,0 +1,5 @@
+$kind: http-request
+name: getStages
+url: "{{url}}/crm/leads/get-stages"
+method: GET
+order: 694846909150090

@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/crm/leads/pineline/stage/leads_by_stage?pineline_id=1"
+method: GET
+queryParams:
+  pineline_id: "1"
+order: 2000

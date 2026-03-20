@@ -1,0 +1,36 @@
+$kind: http-request
+description: >-
+  Отправка корзины на оформление, в SOFT создается накладная с данными из
+  корзины.
+
+
+  Данные должны содержать в себе:
+
+
+  1) Идентификатор клиента client_id  
+
+  2) Список товаров product_id\[\]  
+
+  3) Количестов товаров product_qty\[\], должно соответствовать индексу
+  product_id\[\]  
+
+  4) Тип оплаты payments_method: 1 = Оплата картой, 2 = Наличная оплата
+url: https://dev.zymyran.com/api/midou/cart?client_id=1&product_id[]=1&product_id[]=2&product_qty[]=3&product_qty[]=5&payments_method=1
+method: POST
+queryParams:
+  - key: client_id
+    value: "1"
+  - key: product_id[]
+    value: "1"
+  - key: product_id[]
+    value: "2"
+  - key: product_qty[]
+    value: "3"
+  - key: product_qty[]
+    value: "5"
+  - key: payments_method
+    value: "1"
+body:
+  type: json
+  content: ""
+order: 10000

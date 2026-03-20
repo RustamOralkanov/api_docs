@@ -1,0 +1,29 @@
+$kind: http-request
+url: "{{url}}/accounting/operations"
+method: PUT
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: id
+      value: "3925"
+    - key: bill_id
+      value: "1"
+    - key: type
+      value: "1"
+    - key: total
+      value: "1111"
+    - key: invoice_id
+      value: ""
+      disabled: true
+    - key: bill_outlay_id
+      value: ""
+      disabled: true
+    - key: article_id
+      value: ""
+      disabled: true
+    - key: comments
+      value: ""
+      disabled: true
+order: 9000

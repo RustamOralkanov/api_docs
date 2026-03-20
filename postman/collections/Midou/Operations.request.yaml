@@ -1,0 +1,8 @@
+$kind: http-request
+description: Все связанные бухгалтерские операции относящиеся к пользователю
+url: https://dev.zymyran.com/api/midou/operations?client_id=1&page=1
+method: GET
+queryParams:
+  client_id: "1"
+  page: "1"
+order: 8000

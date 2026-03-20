@@ -1,0 +1,5 @@
+$kind: http-request
+description: Получение всех медиа товара (Фото)
+url: https://dev.zymyran.com/api/midou/products/1/media
+method: GET
+order: 5000

@@ -1,0 +1,51 @@
+$kind: http-request
+url: "{{url}}/warehouse?with_children_count=1&with_product_sum=1&with_product_q\
+  uantity=1"
+method: GET
+queryParams:
+  - key: id
+    value: "1"
+    disabled: true
+    description: id склада
+  - key: smart
+    value: основные средства
+    disabled: true
+    description: поиск по имени
+  - key: city
+    value: "1"
+    disabled: true
+    description: id города
+  - key: cashier
+    value: ""
+    disabled: true
+    description: id кассира
+  - key: warehouse_manager
+    value: "566"
+    disabled: true
+    description: id менеджера
+  - key: permission
+    value: "0"
+    disabled: true
+    description: "тип доступа: 1, 2 или 0"
+  - key: parent_id
+    value: "3"
+    disabled: true
+    description: id родителя
+  - key: is_dynamic
+    value: "0"
+    disabled: true
+    description: булевое поле is_dynamic
+  - key: show_leftovers
+    value: "0"
+    disabled: true
+    description: булевое поле "показывать остатки"
+  - key: with_children_count
+    value: "1"
+  - key: with_product_sum
+    value: "1"
+  - key: with_product_quantity
+    value: "1"
+  - key: status
+    value: "2"
+    disabled: true
+order: 1000

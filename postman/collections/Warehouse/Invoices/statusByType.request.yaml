@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{url}}/invoice/status_by_type?type=1"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  type: "1"
+order: 16000

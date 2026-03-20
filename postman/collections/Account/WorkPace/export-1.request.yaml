@@ -1,0 +1,38 @@
+$kind: http-request
+name: export
+url: "{{url}}/user/workpace/export"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    - key: date
+      value: 2026-02
+      disabled: false
+      description: ""
+    - key: company_id
+      value: "1"
+      disabled: false
+      description: ""
+    - key: director_id
+      value: "1"
+      disabled: false
+      description: ""
+    - key: user_ids[]
+      value: "1"
+      disabled: false
+      description: ""
+    - key: user_ids[]
+      value: "2"
+      disabled: false
+      description: ""
+    - key: user_ids[]
+      value: "3"
+      disabled: false
+      description: ""
+    - key: user_ids[]
+      value: "566"
+      disabled: false
+      description: ""
+order: 9000

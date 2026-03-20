@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{url}}/api/taskman/step/delete"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: step_id
+      value: "139"
+      description: Обязательный параметр. Id шага который нужно удалить.
+order: 3000

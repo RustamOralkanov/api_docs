@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/crm/channels/select-list"
+method: GET
+headers:
+  Accept: application/json
+order: 3000

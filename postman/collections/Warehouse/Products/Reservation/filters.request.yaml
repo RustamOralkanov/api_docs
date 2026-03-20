@@ -1,0 +1,5 @@
+$kind: http-request
+name: filters
+url: "{{url}}/product/reservations/filters"
+method: GET
+order: 551223389326774

@@ -1,0 +1,25 @@
+$kind: http-request
+url: "{{url}}/taskman/task/list_by_step?step_id=127&tag_ids[]=3"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  - key: step_id
+    value: "127"
+  - key: search
+    value: test
+    disabled: true
+  - key: tag_ids[]
+    value: "3"
+body:
+  type: formdata
+  content:
+    - type: text
+      key: board_id
+      value: "1"
+      disabled: true
+    - type: text
+      key: search
+      value: test
+      disabled: true
+order: 5000

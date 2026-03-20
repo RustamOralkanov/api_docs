@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/category/summary"
+method: GET
+headers:
+  Accept: application/json
+order: 2000

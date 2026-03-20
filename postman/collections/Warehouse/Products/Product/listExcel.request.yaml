@@ -1,0 +1,6 @@
+$kind: http-request
+url: "{{url}}/product/list/excel"
+method: GET
+headers:
+  Accept: application/json
+order: 6000

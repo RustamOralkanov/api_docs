@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{url}}/api/taskman/board/delete"
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: board_id
+      value: "52"
+order: 7000

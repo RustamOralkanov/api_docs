@@ -1,0 +1,14 @@
+$kind: http-request
+url: "{{url}}/category"
+method: POST
+headers:
+  Accept: application/json
+body:
+  type: urlencoded
+  content:
+    name[ru]: rus
+    name[en]: eng
+    name[kz]: kzt
+    name[cn]: chn
+    parent_id: "0"
+order: 5000
